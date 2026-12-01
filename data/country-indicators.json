@@ -1377,12 +1377,6 @@
 				"year": 2024,
 				"value": 72.992
 			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2022,
-				"value": 871000000
-			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
@@ -6880,12 +6874,6 @@
 				"year": 2024,
 				"value": 78.264
 			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2020,
-				"value": 107352000000
-			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
@@ -9113,12 +9101,6 @@
 				"name": "Life expectancy at birth",
 				"year": 2024,
 				"value": 68.893
-			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2011,
-				"value": 2065001626.01626
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -12274,12 +12256,6 @@
 				"name": "Life expectancy at birth",
 				"year": 2024,
 				"value": 77.422
-			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2022,
-				"value": 6910000000
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -19566,12 +19542,6 @@
 				"year": 2024,
 				"value": 80.438
 			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2021,
-				"value": 649206262.847519
-			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
@@ -20797,12 +20767,6 @@
 				"name": "Life expectancy at birth",
 				"year": 2024,
 				"value": 78.947
-			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2022,
-				"value": 1096000000
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -28885,12 +28849,6 @@
 				"year": 2024,
 				"value": 57.738
 			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2015,
-				"value": 11997800760.2242
-			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
@@ -29500,12 +29458,6 @@
 				"name": "Life expectancy at birth",
 				"year": 2024,
 				"value": 72.56
-			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2022,
-				"value": 23737634644.3994
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -33205,12 +33157,6 @@
 				"year": 2024,
 				"value": 80.7707317073171
 			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2022,
-				"value": 4672000000
-			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
@@ -33968,12 +33914,6 @@
 				"name": "Life expectancy at birth",
 				"year": 2024,
 				"value": 69.439
-			},
-			"gdpCurrentUsd": {
-				"code": "NY.GDP.MKTP.CD",
-				"name": "GDP current US dollars",
-				"year": 2018,
-				"value": 21606160663.0318
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",

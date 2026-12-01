@@ -846,7 +846,7 @@
 		"iso3166Alpha2": "DK",
 		"iso3166Alpha3": "DNK",
 		"iso3166Numeric": "208",
-		"fips104": "DA",
+		"fips104": null,
 		"ioc": "DEN",
 		"itu": "DNK",
 		"unM49": "208",
@@ -2347,7 +2347,7 @@
 		"fips104": "NL",
 		"ioc": "NED",
 		"itu": "HOL",
-		"unM49": "528",
+		"unM49": null,
 		"aircraftRegistrationPrefix": null,
 		"vehicleRegistrationCode": "NL"
 	},
