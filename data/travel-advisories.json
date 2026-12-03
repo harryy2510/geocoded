@@ -59,7 +59,7 @@
 			"destination": "Antigua and Barbuda",
 			"level": 1,
 			"levelLabel": "Exercise Normal Precautions",
-			"updated": "2026-05-20",
+			"updated": "2026-12-02",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html"
 		},
 		"uk": {
@@ -492,7 +492,7 @@
 			"alertStatus": [
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-09-22T15:45:15Z",
+			"updatedAt": "2026-12-02T12:12:16Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/bolivia"
 		}
 	},
@@ -616,7 +616,7 @@
 		"uk": {
 			"destination": "Belize",
 			"alertStatus": [],
-			"updatedAt": "2026-11-05T16:48:48Z",
+			"updatedAt": "2026-12-02T11:42:26Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/belize"
 		}
 	},
@@ -792,7 +792,7 @@
 		"uk": {
 			"destination": "China",
 			"alertStatus": [],
-			"updatedAt": "2026-08-27T22:02:55Z",
+			"updatedAt": "2026-12-02T12:39:29Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/china"
 		}
 	},
@@ -1176,7 +1176,7 @@
 		"uk": {
 			"destination": "Finland",
 			"alertStatus": [],
-			"updatedAt": "2026-12-01T11:35:47Z",
+			"updatedAt": "2026-12-02T11:08:12Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/finland"
 		}
 	},
@@ -1193,7 +1193,7 @@
 		"uk": {
 			"destination": "Fiji",
 			"alertStatus": [],
-			"updatedAt": "2026-08-10T13:48:05Z",
+			"updatedAt": "2026-12-02T16:39:58Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/fiji"
 		}
 	},
@@ -1221,7 +1221,7 @@
 		"uk": {
 			"destination": "Federated States of Micronesia",
 			"alertStatus": [],
-			"updatedAt": "2026-03-19T14:07:21Z",
+			"updatedAt": "2026-12-02T16:19:54Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/federated-states-of-micronesia"
 		}
 	},
@@ -1391,7 +1391,7 @@
 		"uk": {
 			"destination": "The Gambia",
 			"alertStatus": [],
-			"updatedAt": "2026-11-11T16:50:01Z",
+			"updatedAt": "2026-12-02T11:26:03Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/the-gambia"
 		}
 	},
@@ -1917,7 +1917,7 @@
 		"uk": {
 			"destination": "Kiribati",
 			"alertStatus": [],
-			"updatedAt": "2026-03-19T14:02:38Z",
+			"updatedAt": "2026-12-02T16:17:10Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/kiribati"
 		}
 	},
@@ -2179,7 +2179,7 @@
 		"uk": {
 			"destination": "Lithuania",
 			"alertStatus": [],
-			"updatedAt": "2026-12-01T11:33:29Z",
+			"updatedAt": "2026-12-02T10:53:11Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/lithuania"
 		}
 	},
@@ -2213,7 +2213,7 @@
 		"uk": {
 			"destination": "Latvia",
 			"alertStatus": [],
-			"updatedAt": "2026-12-01T11:33:26Z",
+			"updatedAt": "2026-12-02T10:42:36Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/latvia"
 		}
 	},
@@ -2348,7 +2348,7 @@
 		"uk": {
 			"destination": "Marshall Islands",
 			"alertStatus": [],
-			"updatedAt": "2026-03-19T14:02:32Z",
+			"updatedAt": "2026-12-02T16:35:02Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/marshall-islands"
 		}
 	},
@@ -2893,7 +2893,7 @@
 			"alertStatus": [
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-08-17T14:35:08Z",
+			"updatedAt": "2026-12-02T16:41:01Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea"
 		}
 	},
@@ -3031,7 +3031,7 @@
 		"uk": {
 			"destination": "Palau",
 			"alertStatus": [],
-			"updatedAt": "2025-12-10T13:25:21Z",
+			"updatedAt": "2026-12-02T16:17:18Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/palau"
 		}
 	},
@@ -3185,7 +3185,7 @@
 		"uk": {
 			"destination": "Solomon Islands",
 			"alertStatus": [],
-			"updatedAt": "2026-10-12T11:44:41Z",
+			"updatedAt": "2026-12-02T16:38:56Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/solomon-islands"
 		}
 	},
@@ -3672,7 +3672,7 @@
 		"uk": {
 			"destination": "Tonga",
 			"alertStatus": [],
-			"updatedAt": "2026-03-19T14:02:58Z",
+			"updatedAt": "2026-12-02T16:36:59Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/tonga"
 		}
 	},
@@ -3708,7 +3708,7 @@
 		"uk": {
 			"destination": "Trinidad and Tobago",
 			"alertStatus": [],
-			"updatedAt": "2026-11-11T16:31:16Z",
+			"updatedAt": "2026-12-02T15:35:41Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago"
 		}
 	},
@@ -3725,7 +3725,7 @@
 		"uk": {
 			"destination": "Tuvalu",
 			"alertStatus": [],
-			"updatedAt": "2026-03-19T14:07:18Z",
+			"updatedAt": "2026-12-02T16:17:01Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/tuvalu"
 		}
 	},
@@ -3949,7 +3949,7 @@
 		"uk": {
 			"destination": "Vanuatu",
 			"alertStatus": [],
-			"updatedAt": "2026-03-19T14:02:48Z",
+			"updatedAt": "2026-12-02T16:37:41Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/vanuatu"
 		}
 	},
@@ -3977,7 +3977,7 @@
 		"uk": {
 			"destination": "Samoa",
 			"alertStatus": [],
-			"updatedAt": "2026-03-19T14:02:53Z",
+			"updatedAt": "2026-12-02T16:17:28Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/samoa"
 		}
 	},

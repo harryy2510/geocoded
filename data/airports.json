@@ -77848,7 +77848,7 @@
 		"stateCode": "XJ",
 		"stateName": "Xinjiang",
 		"elevation": 0,
-		"timezone": "Asia/Shanghai",
+		"timezone": "Asia/Urumqi",
 		"modificationDate": "2026-11-19"
 	},
 	{
@@ -81593,7 +81593,31 @@
 		"stateName": "Inner Mongolia",
 		"elevation": 1083,
 		"timezone": "Asia/Shanghai",
-		"modificationDate": "2021-09-20"
+		"modificationDate": "2026-12-01"
+	},
+	{
+		"geonameId": 13733077,
+		"name": "Hohhot Shengle International Airport",
+		"asciiName": "Hohhot Shengle International Airport",
+		"alternateNames": [
+			"HET",
+			"ZBHH"
+		],
+		"unLocode": "CNHET",
+		"airportLocationCode": "HET",
+		"iataCode": "HET",
+		"iataCodeSource": "unlocode-location-code",
+		"latitude": "40.47991",
+		"longitude": "111.57317",
+		"countryCode": "CN",
+		"countryName": "China",
+		"admin1Code": "20",
+		"admin2Code": "1501",
+		"stateCode": "NM",
+		"stateName": "Inner Mongolia",
+		"elevation": 0,
+		"timezone": "Asia/Shanghai",
+		"modificationDate": "2026-12-01"
 	},
 	{
 		"geonameId": 13608549,
@@ -83615,7 +83639,7 @@
 		"stateCode": "XJ",
 		"stateName": "Xinjiang",
 		"elevation": 0,
-		"timezone": "Asia/Shanghai",
+		"timezone": "Asia/Urumqi",
 		"modificationDate": "2026-11-19"
 	},
 	{
@@ -84737,8 +84761,8 @@
 		"stateCode": "XJ",
 		"stateName": "Xinjiang",
 		"elevation": 0,
-		"timezone": "Asia/Urumqi",
-		"modificationDate": "2026-11-19"
+		"timezone": "Asia/Shanghai",
+		"modificationDate": "2026-12-01"
 	},
 	{
 		"geonameId": 6301387,
@@ -86869,7 +86893,7 @@
 		"stateCode": "XJ",
 		"stateName": "Xinjiang",
 		"elevation": 0,
-		"timezone": "Asia/Shanghai",
+		"timezone": "Asia/Urumqi",
 		"modificationDate": "2026-11-19"
 	},
 	{
