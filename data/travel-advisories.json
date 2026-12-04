@@ -678,7 +678,7 @@
 			"alertStatus": [
 				"avoid_all_travel_to_parts"
 			],
-			"updatedAt": "2026-05-28T11:08:37Z",
+			"updatedAt": "2026-12-03T12:05:31Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/central-african-republic"
 		}
 	},
@@ -755,7 +755,7 @@
 		"uk": {
 			"destination": "Chile",
 			"alertStatus": [],
-			"updatedAt": "2026-11-30T11:41:06Z",
+			"updatedAt": "2026-12-03T16:09:44Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/chile"
 		}
 	},
@@ -1639,7 +1639,7 @@
 		"uk": {
 			"destination": "Indonesia",
 			"alertStatus": [],
-			"updatedAt": "2026-09-18T10:54:47Z",
+			"updatedAt": "2026-12-03T05:55:56Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/indonesia"
 		}
 	},
@@ -3781,7 +3781,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-12-01T11:39:32Z",
+			"updatedAt": "2026-12-03T12:07:16Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/ukraine"
 		}
 	},
