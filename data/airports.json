@@ -194570,6 +194570,8 @@
 			"Aeroport de Berlevag",
 			"Aéroport de Berlevåg",
 			"BVG",
+			"Bearalvagi girdihamman",
+			"Bearalvági girdihámman",
 			"Berlevag Airport",
 			"Berlevag lufthamn",
 			"Berlevag lufthavn",
@@ -194577,6 +194579,8 @@
 			"Berlevåg lufthamn",
 			"Berlevåg lufthavn",
 			"ENBV",
+			"Paeaerlyvookin lentohamina",
+			"Päärlyvookin lentohamina",
 			"frwdgah brlwag",
 			"Аэропорт Берлевог",
 			"فرودگاه برلواگ"
@@ -194595,7 +194599,7 @@
 		"stateName": "Finnmark",
 		"elevation": 1,
 		"timezone": "Europe/Oslo",
-		"modificationDate": "2024-01-27"
+		"modificationDate": "2026-12-04"
 	},
 	{
 		"geonameId": 6296726,

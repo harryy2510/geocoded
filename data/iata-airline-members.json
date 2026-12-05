@@ -531,13 +531,13 @@
 		"countryCode": "US"
 	},
 	{
-		"name": "Albastar",
-		"iataDesignator": "AP",
-		"accountingCode": null,
-		"icaoCode": "LAV",
-		"countryName": "Spain",
+		"name": "Allegiant",
+		"iataDesignator": "G4",
+		"accountingCode": "268",
+		"icaoCode": "AAY",
+		"countryName": "United States",
 		"controlledDuplicate": false,
-		"countryCode": "ES"
+		"countryCode": "US"
 	},
 	{
 		"name": "AlMasria Universal Airlines",
@@ -1512,6 +1512,15 @@
 		"countryCode": "MD"
 	},
 	{
+		"name": "flyplus Airlines",
+		"iataDesignator": "NE",
+		"accountingCode": "477",
+		"icaoCode": "NMA",
+		"countryName": "Egypt",
+		"controlledDuplicate": false,
+		"countryCode": "EG"
+	},
+	{
 		"name": "Freebird Airlines",
 		"iataDesignator": "FH",
 		"accountingCode": null,
@@ -2151,6 +2160,15 @@
 		"countryCode": "CL"
 	},
 	{
+		"name": "LEVEL",
+		"iataDesignator": "LL",
+		"accountingCode": "005",
+		"icaoCode": "LVL",
+		"countryName": "Spain",
+		"controlledDuplicate": false,
+		"countryCode": "ES"
+	},
+	{
 		"name": "Link Airways",
 		"iataDesignator": "FC",
 		"accountingCode": "441",
@@ -2394,15 +2412,6 @@
 		"countryCode": "IT"
 	},
 	{
-		"name": "Nesma Airlines",
-		"iataDesignator": "NE",
-		"accountingCode": "477",
-		"icaoCode": "NMA",
-		"countryName": "Egypt",
-		"controlledDuplicate": false,
-		"countryCode": "EG"
-	},
-	{
 		"name": "Nile Air",
 		"iataDesignator": "NP",
 		"accountingCode": "325",
@@ -2563,15 +2572,6 @@
 		"countryName": "Philippines",
 		"controlledDuplicate": false,
 		"countryCode": "PH"
-	},
-	{
-		"name": "Plus Ultra",
-		"iataDesignator": "PU",
-		"accountingCode": "663",
-		"icaoCode": "PUE",
-		"countryName": "Spain",
-		"controlledDuplicate": false,
-		"countryCode": "ES"
 	},
 	{
 		"name": "Polar Air Cargo",

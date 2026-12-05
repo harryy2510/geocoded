@@ -217,7 +217,7 @@
 		"uk": {
 			"destination": "Australia",
 			"alertStatus": [],
-			"updatedAt": "2026-03-19T14:06:09Z",
+			"updatedAt": "2026-12-04T16:55:12Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/australia"
 		}
 	},
@@ -1089,7 +1089,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-10-27T16:03:56Z",
+			"updatedAt": "2026-12-04T14:25:02Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/egypt"
 		}
 	},
@@ -2077,7 +2077,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-08-10T13:51:12Z",
+			"updatedAt": "2026-12-04T16:05:04Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/lebanon"
 		}
 	},
