@@ -1351,7 +1351,7 @@
 			"alertStatus": [
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-11-04T17:07:08Z",
+			"updatedAt": "2026-12-08T13:33:52Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/ghana"
 		}
 	},
@@ -1391,7 +1391,7 @@
 		"uk": {
 			"destination": "The Gambia",
 			"alertStatus": [],
-			"updatedAt": "2026-12-02T11:26:03Z",
+			"updatedAt": "2026-12-08T09:23:40Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/the-gambia"
 		}
 	},
@@ -2077,7 +2077,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-12-04T16:05:04Z",
+			"updatedAt": "2026-12-08T15:06:59Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/lebanon"
 		}
 	},
@@ -3266,7 +3266,7 @@
 		"uk": {
 			"destination": "St Helena, Ascension and Tristan da Cunha",
 			"alertStatus": [],
-			"updatedAt": "2026-09-10T13:21:17Z",
+			"updatedAt": "2026-12-07T16:27:43Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha"
 		}
 	},
