@@ -127848,8 +127848,8 @@
 		"stateCode": "AB",
 		"stateName": "Abkhazia",
 		"elevation": 0,
-		"timezone": "Asia/Tbilisi",
-		"modificationDate": "2023-05-29"
+		"timezone": "Europe/Moscow",
+		"modificationDate": "2026-12-09"
 	},
 	{
 		"geonameId": 6452621,
@@ -525652,8 +525652,8 @@
 		"stateCode": "AK",
 		"stateName": "Alaska",
 		"elevation": 12,
-		"timezone": "America/Anchorage",
-		"modificationDate": "2024-03-29"
+		"timezone": "America/Adak",
+		"modificationDate": "2026-12-09"
 	},
 	{
 		"geonameId": 5045539,
