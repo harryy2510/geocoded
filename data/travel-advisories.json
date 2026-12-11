@@ -286,9 +286,9 @@
 		"countryName": "Barbados",
 		"us": {
 			"destination": "Barbados",
-			"level": 1,
-			"levelLabel": "Exercise Normal Precautions",
-			"updated": "2026-04-10",
+			"level": 2,
+			"levelLabel": "Exercise Increased Caution",
+			"updated": "2026-12-11",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html"
 		},
 		"uk": {
@@ -3932,7 +3932,7 @@
 		"uk": {
 			"destination": "Vietnam",
 			"alertStatus": [],
-			"updatedAt": "2026-09-21T13:25:10Z",
+			"updatedAt": "2026-12-11T10:07:54Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/vietnam"
 		}
 	},

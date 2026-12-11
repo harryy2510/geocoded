@@ -601,6 +601,12 @@
 				"year": 2024,
 				"value": 1.582
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2001,
+				"value": 98.9499969482422
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -1413,6 +1419,12 @@
 				"year": 2024,
 				"value": 2.267
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1980,
+				"value": 97.3399963378906
+			},
 			"forestAreaPercent": {
 				"code": "AG.LND.FRST.ZS",
 				"name": "Forest area percent of land area",
@@ -1872,6 +1884,12 @@
 				"year": 2024,
 				"value": 1.606
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2010,
+				"value": 96.8199996948242
+			},
 			"forestAreaPercent": {
 				"code": "AG.LND.FRST.ZS",
 				"name": "Forest area percent of land area",
@@ -2195,6 +2213,12 @@
 				"year": 2024,
 				"value": 1.492
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2013,
+				"value": 96.9899978637695
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -2351,6 +2375,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.708
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1970,
+				"value": 99.2699966430664
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -2991,6 +3021,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.72
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2011,
+				"value": 98.3499984741211
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -3785,6 +3821,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.731
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2011,
+				"value": 96.0899963378906
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -4607,6 +4649,12 @@
 				"year": 2024,
 				"value": 2.703
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2003,
+				"value": 81.1900024414062
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -4763,6 +4811,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.217
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 99.870002746582
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -5413,6 +5467,12 @@
 				"year": 2024,
 				"value": 5.954
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 42.439998626709
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -5569,6 +5629,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 4.109
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2005,
+				"value": 76.1100006103516
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -6056,6 +6122,12 @@
 				"year": 2024,
 				"value": 1.14
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2017,
+				"value": 96.4000015258789
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -6212,6 +6284,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 4.261
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2018,
+				"value": 72.5500030517578
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -6696,6 +6774,12 @@
 				"year": 2024,
 				"value": 1.318
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2011,
+				"value": 97.4100036621094
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -6855,6 +6939,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.445
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 97.6500015258789
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -7323,6 +7413,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.38
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2011,
+				"value": 98.6800003051758
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -8423,6 +8519,12 @@
 				"year": 2024,
 				"value": 2.723
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2008,
+				"value": 75.1399993896484
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -8742,6 +8844,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.18
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2011,
+				"value": 99.8899993896484
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -9065,6 +9173,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 3.68
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2008,
+				"value": 64.6600036621094
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -10633,6 +10747,12 @@
 				"year": 2024,
 				"value": 1.472
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1970,
+				"value": 97.7900009155273
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -11551,6 +11671,12 @@
 				"year": 2024,
 				"value": 4.131
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2018,
+				"value": 39.6199989318848
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -11717,6 +11843,12 @@
 				"year": 2024,
 				"value": 4.116
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2000,
+				"value": 88.3099975585938
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -11873,6 +12005,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.24
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2009,
+				"value": 93.9100036621094
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -12190,6 +12328,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 2.748
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1990,
+				"value": 99.370002746582
 			},
 			"forestAreaPercent": {
 				"code": "AG.LND.FRST.ZS",
@@ -12985,6 +13129,12 @@
 				"year": 2024,
 				"value": 1.46
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2001,
+				"value": 98.1500015258789
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -13142,6 +13292,12 @@
 				"year": 2024,
 				"value": 2.625
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2017,
+				"value": 68.0100021362305
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -13298,6 +13454,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.41
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1980,
+				"value": 98.8600006103516
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -13775,6 +13937,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 2.87
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1983,
+				"value": 91.75
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -14709,6 +14877,12 @@
 				"year": 2024,
 				"value": 1.18
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 99.3499984741211
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -14874,6 +15048,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.351
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1999,
+				"value": 79.9199981689453
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -15352,6 +15532,12 @@
 				"year": 2024,
 				"value": 3.167
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2000,
+				"value": 82.2300033569336
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -15508,6 +15694,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 2.6
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2009,
+				"value": 99.2399978637695
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -16270,6 +16462,12 @@
 				"year": 2024,
 				"value": 1.784
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2008,
+				"value": 100
+			},
 			"forestAreaPercent": {
 				"code": "AG.LND.FRST.ZS",
 				"name": "Forest area percent of land area",
@@ -16420,6 +16618,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 0.748
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2008,
+				"value": 97.9700012207031
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -16735,6 +16939,12 @@
 				"year": 2024,
 				"value": 1.525
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2017,
+				"value": 98.870002746582
+			},
 			"forestAreaPercent": {
 				"code": "AG.LND.FRST.ZS",
 				"name": "Forest area percent of land area",
@@ -16885,6 +17095,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 2.984
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2009,
+				"value": 99.7300033569336
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -17205,6 +17421,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 2.227
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 92.0099744752418
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -17822,6 +18044,12 @@
 				"year": 2024,
 				"value": 3.864
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2010,
+				"value": 59.4030316392756
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -18142,6 +18370,12 @@
 				"year": 2024,
 				"value": 1.11
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2011,
+				"value": 99.8199996948242
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -18456,6 +18690,12 @@
 				"year": 2024,
 				"value": 1.24
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2011,
+				"value": 99.9000015258789
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -18613,6 +18853,12 @@
 				"year": 2024,
 				"value": 2.298
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1984,
+				"value": 60.1599998474121
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -18769,6 +19015,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 2.208
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2014,
+				"value": 64.2600021362305
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -19060,6 +19312,12 @@
 				"year": 2024,
 				"value": 1.726
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2014,
+				"value": 99.3600006103516
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -19210,6 +19468,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.8
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2018,
+				"value": 98.5299987792969
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -19796,6 +20060,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.4
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2002,
+				"value": 96.129997253418
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -20442,6 +20712,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 0.582
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2016,
+				"value": 96.5400009155273
 			}
 		}
 	},
@@ -20902,6 +21178,12 @@
 				"year": 2024,
 				"value": 1.01
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2011,
+				"value": 93.3099975585938
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -21221,6 +21503,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.56
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 98.2099990844727
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -22194,6 +22482,12 @@
 				"year": 2024,
 				"value": 1.964
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1996,
+				"value": 96.1399993896484
+			},
 			"forestAreaPercent": {
 				"code": "AG.LND.FRST.ZS",
 				"name": "Forest area percent of land area",
@@ -22680,6 +22974,12 @@
 				"year": 2024,
 				"value": 2.206
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2014,
+				"value": 87.327180649097
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -23150,6 +23450,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.961
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 68.7099990844727
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -24754,6 +25060,12 @@
 				"year": 2024,
 				"value": 1.14
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1978,
+				"value": 98.7399978637695
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -24922,6 +25234,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 0.92
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2017,
+				"value": 92.3899993896484
 			},
 			"forestAreaPercent": {
 				"code": "AG.LND.FRST.ZS",
@@ -25230,6 +25548,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.41
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2011,
+				"value": 94.4800033569336
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -25707,6 +26031,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.717
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2014,
+				"value": 97.75
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -26683,6 +27013,12 @@
 				"year": 2024,
 				"value": 3.513
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1999,
+				"value": 76.5999984741211
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -26833,6 +27169,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.85
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2010,
+				"value": 93.9499969482422
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -26990,6 +27332,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 4.264
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2008,
+				"value": 53.5200004577637
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -27477,6 +27825,12 @@
 				"year": 2024,
 				"value": 1.52
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1991,
+				"value": 99.5199966430664
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -27799,6 +28153,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 3.703
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 43.5800018310547
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -28428,6 +28788,12 @@
 				"year": 2024,
 				"value": 2.231
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2012,
+				"value": 92.870002746582
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -28578,6 +28944,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 3.785
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2008,
+				"value": 26.8299999237061
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -28735,6 +29107,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 3.596
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 87.4400024414062
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -29654,6 +30032,12 @@
 				"year": 2024,
 				"value": 6.028
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 30.6299991607666
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -30145,6 +30529,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 3.036
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2009,
+				"value": 99.7298704511844
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -31121,6 +31511,12 @@
 				"year": 2024,
 				"value": 1.536
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1990,
+				"value": 96.9400024414062
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -31606,6 +32002,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 0.988
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2001,
+				"value": 99.4300003051758
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -32428,6 +32830,12 @@
 				"year": 2024,
 				"value": 1.761
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1970,
+				"value": 95.629997253418
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -32584,6 +32992,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 2.077
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2017,
+				"value": 97.1837183128414
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -33331,6 +33745,12 @@
 				"year": 2024,
 				"value": 3.801
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 97.9899978637695
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -33614,6 +34034,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 4.499
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 1994,
+				"value": 37.0900001525879
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -34106,6 +34532,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 3.674
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2019,
+				"value": 93.2300033569336
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
