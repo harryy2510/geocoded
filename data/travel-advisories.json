@@ -1309,7 +1309,7 @@
 			"alertStatus": [
 				"avoid_all_travel_to_parts"
 			],
-			"updatedAt": "2026-11-12T16:54:23Z",
+			"updatedAt": "2026-12-12T17:18:00Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/georgia"
 		}
 	},
@@ -2815,7 +2815,7 @@
 			"destination": "Oman",
 			"level": 3,
 			"levelLabel": "Reconsider Travel",
-			"updated": "2026-10-23",
+			"updated": "2026-12-11",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
 		},
 		"uk": {
@@ -3110,7 +3110,7 @@
 		"uk": {
 			"destination": "Serbia",
 			"alertStatus": [],
-			"updatedAt": "2026-12-01T11:35:18Z",
+			"updatedAt": "2026-12-12T09:46:47Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/serbia"
 		}
 	},
