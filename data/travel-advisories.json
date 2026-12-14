@@ -313,7 +313,7 @@
 			"alertStatus": [
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-10-22T08:30:24Z",
+			"updatedAt": "2026-12-14T15:42:13Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/bangladesh"
 		}
 	},
@@ -2548,7 +2548,7 @@
 		"uk": {
 			"destination": "Maldives",
 			"alertStatus": [],
-			"updatedAt": "2026-12-09T13:45:55Z",
+			"updatedAt": "2026-12-14T15:49:14Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/maldives"
 		}
 	},
@@ -3527,9 +3527,10 @@
 		"uk": {
 			"destination": "Chad",
 			"alertStatus": [
-				"avoid_all_travel_to_parts"
+				"avoid_all_travel_to_parts",
+				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-11-04T14:33:29Z",
+			"updatedAt": "2026-12-14T16:38:42Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/chad"
 		}
 	},
