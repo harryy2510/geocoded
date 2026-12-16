@@ -63,11 +63,11 @@
 			"Abu-Dabi",
 			"Aerodrom Abu Dabi",
 			"Aeroport Internacional dAbu Dhabi",
-			"Aeroport international dAbou Dabi",
+			"Aeroport international d'Abou Dabi",
 			"Aeroporto Internacional de Abu Dabi",
 			"Aeroporto Internazionale di Abu Dhabi",
 			"Aeropuerto Internacional de Abu Dabi",
-			"Aéroport international dAbou Dabi",
+			"Aéroport international d'Abou Dabi",
 			"Bandar Udara Internasional Abu Dhabi",
 			"Flughafen Abu Dhabi",
 			"Furudgoҳi Bajn‌almillalii Abu-Dabi",
@@ -113,7 +113,7 @@
 		"stateName": "Abu Dhabi",
 		"elevation": 26,
 		"timezone": "Asia/Dubai",
-		"modificationDate": "2024-03-14"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 6300095,
@@ -54646,11 +54646,11 @@
 		"name": "Halifax Stanfield International Airport",
 		"asciiName": "Halifax Stanfield International Airport",
 		"alternateNames": [
-			"Aeroport international Stanfield dHalifax",
+			"Aeroport international Stanfield d'Halifax",
 			"Aeroporto Internacional de Halifax",
 			"Aeroporto Internazionale di Halifax",
 			"Aeropuerto Internacional de Halifax-Stanfield",
-			"Aéroport international Stanfield dHalifax",
+			"Aéroport international Stanfield d'Halifax",
 			"Bandar Udara Internasional Halifax",
 			"CYHZ",
 			"Halifax Stanfield International Airport",
@@ -54685,7 +54685,7 @@
 		"stateName": "Nova Scotia",
 		"elevation": 145,
 		"timezone": "America/Halifax",
-		"modificationDate": "2024-02-28"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 8533145,
@@ -123897,10 +123897,10 @@
 		"asciiName": "East Midlands Airport",
 		"alternateNames": [
 			"Aerodromio tou Ist Mintlants",
-			"Aeroport dEast Midlands",
+			"Aeroport d'East Midlands",
 			"Aeroporto delle Midlands Orientali",
 			"Aeropuerto de East Midlands",
-			"Aéroport dEast Midlands",
+			"Aéroport d'East Midlands",
 			"Bandar Udara East Midlands",
 			"EGNX",
 			"EMA",
@@ -123935,7 +123935,7 @@
 		"stateName": "Leicestershire",
 		"elevation": 93,
 		"timezone": "Europe/London",
-		"modificationDate": "2018-07-03"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 7668196,
@@ -169233,13 +169233,13 @@
 		"name": "Incheon International Airport",
 		"asciiName": "Incheon International Airport",
 		"alternateNames": [
-			"Aeroport international dIncheon",
+			"Aeroport international d'Incheon",
 			"Aeroporto Internacional de Incheon",
 			"Aeroporto Internazionale di Seul-Incheon",
 			"Aeroportul International Incheon",
 			"Aeroportul Internațional Incheon",
 			"Aeropuerto Internacional de Incheon",
-			"Aéroport international dIncheon",
+			"Aéroport international d'Incheon",
 			"Bandar Udara Internasional Incheon",
 			"Bandara Internasional Incheon",
 			"Flughafen Incheon",
@@ -169311,7 +169311,7 @@
 		"stateName": "Incheon",
 		"elevation": 7,
 		"timezone": "Asia/Seoul",
-		"modificationDate": "2023-06-28"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 6194228,
@@ -214152,11 +214152,11 @@
 		"name": "Iloilo International Airport",
 		"asciiName": "Iloilo International Airport",
 		"alternateNames": [
-			"Aeroport international dIloilo",
+			"Aeroport international d'Iloilo",
 			"Aeroporto di Iloilo",
 			"Aeropuerto Internacional de Iloilo",
 			"Aeropuerto Internacional de Iloílo",
-			"Aéroport international dIloilo",
+			"Aéroport international d'Iloilo",
 			"Hulugpaan sang Iloilo",
 			"ILO",
 			"Iloilo International Airport",
@@ -214191,7 +214191,7 @@
 		"stateName": "Province of Iloilo",
 		"elevation": 8,
 		"timezone": "Asia/Manila",
-		"modificationDate": "2017-12-13"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 8521685,
@@ -239878,10 +239878,10 @@
 		"asciiName": "Umea Airport",
 		"alternateNames": [
 			"Aehroport Umeo",
-			"Aeroport dUmea",
+			"Aeroport d'Umea",
 			"Aeropuerto de Umea",
 			"Aeropuerto de Umeå",
-			"Aéroport dUmeå",
+			"Aéroport d'Umeå",
 			"Bandar Udara Umea",
 			"Bandar Udara Umeå",
 			"ESNU",
@@ -239924,7 +239924,7 @@
 		"stateName": "Västerbotten",
 		"elevation": 7,
 		"timezone": "Europe/Stockholm",
-		"modificationDate": "2014-01-12"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 2666225,
@@ -330283,11 +330283,11 @@
 		"asciiName": "Daniel K. Inouye International Airport",
 		"alternateNames": [
 			"Aerborzh Etrevroadel Honolulu",
-			"Aeroport international dHonolulu",
+			"Aeroport international d'Honolulu",
 			"Aeroporto Internacional de Honolulu",
 			"Aeroporto Internazionale di Honolulu",
 			"Aeropuerto Internacional de Honolulu",
-			"Aéroport international dHonolulu",
+			"Aéroport international d'Honolulu",
 			"Bandar Udara Internasional Honolulu",
 			"Daniel K. Inouye International Airport",
 			"Gonolulu",
@@ -330333,7 +330333,7 @@
 		"stateName": "Hawaii",
 		"elevation": 2,
 		"timezone": "Pacific/Honolulu",
-		"modificationDate": "2018-04-24"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 8096530,
@@ -350243,9 +350243,9 @@
 		"name": "Eppley Airfield",
 		"asciiName": "Eppley Airfield",
 		"alternateNames": [
-			"Aeroport Eppley dOmaha",
+			"Aeroport Eppley d'Omaha",
 			"Aeroporto Eppley",
-			"Aéroport Eppley dOmaha",
+			"Aéroport Eppley d'Omaha",
 			"Eppley Airfield",
 			"KOMA",
 			"OMA",
@@ -350269,7 +350269,7 @@
 		"stateName": "Nebraska",
 		"elevation": 297,
 		"timezone": "America/Chicago",
-		"modificationDate": "2017-05-23"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 4060838,
@@ -397540,9 +397540,9 @@
 		"name": "Hilo International Airport",
 		"asciiName": "Hilo International Airport",
 		"alternateNames": [
-			"Aeroport international dHilo",
+			"Aeroport international d'Hilo",
 			"Aeropuerto Internacional de Hilo",
-			"Aéroport international dHilo",
+			"Aéroport international d'Hilo",
 			"Bandar Udara Internasional Hilo",
 			"Flughafen Hilo",
 			"General Lyman Field",
@@ -397573,7 +397573,7 @@
 		"stateName": "Hawaii",
 		"elevation": 9,
 		"timezone": "Pacific/Honolulu",
-		"modificationDate": "2011-12-11"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 5157643,
@@ -407192,11 +407192,11 @@
 		"name": "Indianapolis International Airport",
 		"asciiName": "Indianapolis International Airport",
 		"alternateNames": [
-			"Aeroport international dIndianapolis",
+			"Aeroport international d'Indianapolis",
 			"Aeroporto Internazionale di Indianapolis",
 			"Aeropuerto Internacional de Indianapolis",
 			"Aeropuerto Internacional de Indianápolis",
-			"Aéroport international dIndianapolis",
+			"Aéroport international d'Indianapolis",
 			"Bandar Udara Internasional Indianapolis",
 			"Flughafen Indianapolis",
 			"IND",
@@ -407230,7 +407230,7 @@
 		"stateName": "Indiana",
 		"elevation": 231,
 		"timezone": "America/Indiana/Indianapolis",
-		"modificationDate": "2017-05-23"
+		"modificationDate": "2026-12-15"
 	},
 	{
 		"geonameId": 4259428,
