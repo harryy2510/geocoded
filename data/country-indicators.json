@@ -80,7 +80,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 4500982731.80784
+				"value": 4571685776.70588
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -109,8 +109,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 155.692108667529
+				"year": 2025,
+				"value": 162.691788092251
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -218,8 +218,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 552324919095.872
+				"year": 2025,
+				"value": 614398363861.427
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -230,8 +230,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 3.99181200361831
+				"year": 2025,
+				"value": 6.23429997860796
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -260,8 +260,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 203.206410299544
+				"year": 2025,
+				"value": 214.00383395029
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -545,7 +545,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 2338196296.2963
+				"value": 2249425925.92593
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -557,7 +557,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.99803998431987
+				"value": 2.07483377255868
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -711,7 +711,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 30540188271.3421
+				"value": 30511562038.7526
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -723,7 +723,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.78893836241024
+				"value": 3.6600603118393
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -752,8 +752,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 89.1328603947682
+				"year": 2025,
+				"value": 89.487492007961
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -874,7 +874,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 29243452882.3545
+				"value": 29308526136.2756
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -886,7 +886,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 7.2
+				"value": 7.09999999999999
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -915,8 +915,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 134.88694751567
+				"year": 2025,
+				"value": 140.605650046657
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -1046,7 +1046,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 122174889423.635
+				"value": 121273965486.524
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -1087,8 +1087,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 69.7039467163584
+				"year": 2025,
+				"value": 72.7471737412967
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -1218,7 +1218,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 683097891618.597
+				"value": 685206867644.208
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -1230,7 +1230,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.36733330217022
+				"value": 4.48324462754515
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -1259,8 +1259,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 140.234979049333
+				"year": 2025,
+				"value": 140.779254224376
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -1514,7 +1514,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 579470021095.418
+				"value": 585552838971.49
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -1526,7 +1526,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.615747280959056
+				"value": 0.667055517071361
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -1555,8 +1555,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 124.45929984531
+				"year": 2025,
+				"value": 125.377815552932
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -1671,7 +1671,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1798518933689.21
+				"value": 1804898443663.63
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -1683,7 +1683,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.35039785076631
+				"value": 1.57966857848039
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -1712,8 +1712,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 112.581025002429
+				"year": 2025,
+				"value": 112.67135280436
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -1827,8 +1827,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 4167588070.29217
+				"year": 2025,
+				"value": 4358268324.94338
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -1839,8 +1839,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 6.81077669324554
+				"year": 2025,
+				"value": 3.37283105481181
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -2029,8 +2029,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 109.543149535867
+				"year": 2025,
+				"value": 105.693463552994
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -2151,7 +2151,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 32599982936.3931
+				"value": 33509972470.0722
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -2163,7 +2163,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.12861913138053
+				"value": 2.42912354934441
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -2192,8 +2192,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 121.232373011893
+				"year": 2025,
+				"value": 120.751346694924
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -2326,7 +2326,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.70000021764021
+				"value": 2.74626784712484
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -2518,8 +2518,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 108.077037369691
+				"year": 2025,
+				"value": 105.681623420309
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -2652,7 +2652,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.983117967125935
+				"value": 0.983117967125906
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -2681,8 +2681,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 103.90465332676
+				"year": 2025,
+				"value": 107.913652667753
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -2838,8 +2838,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 116.5895933212
+				"year": 2025,
+				"value": 122.68970839782
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -2960,7 +2960,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 130777235529.606
+				"value": 131374927524.045
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -2972,7 +2972,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.0963663917961
+				"value": 3.01652442689124
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -3001,8 +3001,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 118.067152838789
+				"year": 2025,
+				"value": 117.874082590668
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -3164,8 +3164,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 159.536143577452
+				"year": 2025,
+				"value": 141.506463696927
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -3286,7 +3286,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 3364713864.08488
+				"value": 3652227649.41631
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -3298,7 +3298,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.24010529884178
+				"value": 4.26103325583973
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -3327,8 +3327,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 63.1631365759764
+				"year": 2025,
+				"value": 57.0922188132969
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -3449,7 +3449,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 24566420903.5337
+				"value": 29088701135.9867
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -3461,7 +3461,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 8.07408453688336
+				"value": 8.0723924306612
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -3490,8 +3490,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 125.940873932186
+				"year": 2025,
+				"value": 122.709744398378
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -3620,8 +3620,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 9194499000
+				"year": 2025,
+				"value": 9420000000
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -3632,8 +3632,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 1.88822861970388
+				"year": 2025,
+				"value": 0.593579996701934
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -3760,7 +3760,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 15031980994.1121
+				"value": 14997074782.3294
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -3772,7 +3772,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.66956214816436
+				"value": 0.983993094612146
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -3784,7 +3784,7 @@
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
 				"year": 2025,
-				"value": -0.302994414446814
+				"value": -0.302994414446761
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -3801,8 +3801,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 118.130579766209
+				"year": 2025,
+				"value": 115.222053052559
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -4136,8 +4136,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 101.926846460424
+				"year": 2025,
+				"value": 101.709112774699
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -4257,8 +4257,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 15832800000
+				"year": 2025,
+				"value": 17218700000
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -4269,8 +4269,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 3.37866553336166
+				"year": 2025,
+				"value": 3.80069524913094
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -4415,7 +4415,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 3579320145.13077
+				"value": 3654054510.01147
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -4427,7 +4427,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 8.00502716233098
+				"value": 8.52117285834342
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -4456,8 +4456,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 99.7576826476519
+				"year": 2025,
+				"value": 93.9397400719484
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -4587,7 +4587,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 19928479839.4476
+				"value": 19926211678.7119
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -4599,7 +4599,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": -0.733898323852287
+				"value": -0.733898313278246
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -4628,8 +4628,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 163.999922257361
+				"year": 2025,
+				"value": 177.211662832605
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -4791,8 +4791,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 131.123016605614
+				"year": 2025,
+				"value": 132.52060576578
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -4913,7 +4913,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 3326500000
+				"value": 3334451637.9765
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -4925,7 +4925,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.74831731763744
+				"value": 2.91793637817518
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -5076,7 +5076,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 2319899772425.92
+				"value": 2321181506741.59
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -5088,7 +5088,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.74268536175708
+				"value": 1.85340022615217
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -5117,8 +5117,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 94.1059718794246
+				"year": 2025,
+				"value": 96.1952462452515
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -5242,7 +5242,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 91030531316.9936
+				"value": 92833570213.0598
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -5254,7 +5254,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.75924471639999
+				"value": 5.71071892829933
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -5283,8 +5283,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 58.532153345468
+				"year": 2025,
+				"value": 65.5210136181274
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -5405,7 +5405,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 3066109226.40165
+				"value": 4816325530.55948
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -5417,7 +5417,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.49950000393781
+				"value": 5.50926839167451
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -5429,7 +5429,7 @@
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
 				"year": 2025,
-				"value": 1.00198012768088
+				"value": 1.00454995557559
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -5609,8 +5609,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 95.5319320614796
+				"year": 2025,
+				"value": 96.1069403558088
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -5755,7 +5755,7 @@
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
 				"year": 2025,
-				"value": 0.154376978290185
+				"value": 0.154399231062563
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -5772,8 +5772,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 129.471369643132
+				"year": 2025,
+				"value": 134.849672820693
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -5929,8 +5929,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 183.875985110648
+				"year": 2025,
+				"value": 185.667767409471
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -6223,7 +6223,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 58933453923.761
+				"value": 59240956793.7954
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -6235,7 +6235,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.20000015616144
+				"value": 3.46476810668494
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -6264,8 +6264,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 108.213130152497
+				"year": 2025,
+				"value": 133.648772059433
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -6398,7 +6398,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.95994886240992
+				"value": 4.95994886238805
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -6427,8 +6427,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 131.753932036803
+				"year": 2025,
+				"value": 132.017192047985
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -6549,7 +6549,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 457410034202.523
+				"value": 457095462916.268
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -6561,7 +6561,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.64201548985928
+				"value": 2.56989020482376
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -6590,8 +6590,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 174.094289675393
+				"year": 2025,
+				"value": 178.937186240275
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -6736,7 +6736,7 @@
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
 				"year": 2025,
-				"value": -0.073671440596217
+				"value": -0.0736714405962868
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -6753,8 +6753,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 136.024511151268
+				"year": 2025,
+				"value": 138.20489234322
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -6919,8 +6919,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 72.930002350684
+				"year": 2025,
+				"value": 73.051437373888
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -7082,8 +7082,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 111.84067886381
+				"year": 2025,
+				"value": 112.518252466216
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -7203,8 +7203,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 3561178212.2905
+				"year": 2025,
+				"value": 3820443872.59528
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -7215,8 +7215,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 5.02690015475606
+				"year": 2025,
+				"value": 5.12999999999992
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -7352,7 +7352,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 41225787247.3309
+				"value": 43294241719.7725
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -7364,7 +7364,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.77325347982725
+				"value": 4.78558426929739
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -7394,7 +7394,7 @@
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
 				"year": 2024,
-				"value": 156.218025662252
+				"value": 156.218025662251
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -7556,8 +7556,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 126.600163061009
+				"year": 2025,
+				"value": 128.681962957003
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -7672,7 +7672,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 5050922925047.05
+				"value": 5118495916654.89
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -7684,7 +7684,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.239578342117881
+				"value": 0.228942151650855
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -7713,8 +7713,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 129.150921864378
+				"year": 2025,
+				"value": 126.553559422932
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -7829,7 +7829,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 4624533092.31886
+				"value": 4489378395.35001
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -7841,7 +7841,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 6.4954610524268
+				"value": 4.85145925540245
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -7986,7 +7986,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 462526660468.393
+				"value": 470948359667.358
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -7998,7 +7998,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.92843280014236
+				"value": 3.45442131600836
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -8027,8 +8027,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 126.686532566268
+				"year": 2025,
+				"value": 127.084366582163
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -8143,7 +8143,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 723859259.259259
+				"value": 738200000
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -8155,7 +8155,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.05243763087539
+				"value": 3.72492523359375
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -8335,8 +8335,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 93.7095828968519
+				"year": 2025,
+				"value": 95.5111880252978
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -8469,7 +8469,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.815543719231
+				"value": 3.81554371887785
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -8498,8 +8498,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 115.457278573892
+				"year": 2025,
+				"value": 113.305785782541
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -8644,7 +8644,7 @@
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
 				"year": 2025,
-				"value": 0.710469324989076
+				"value": 0.710469324989001
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -8661,8 +8661,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 101.598265014024
+				"year": 2025,
+				"value": 100.208005556729
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -8783,7 +8783,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 47030833798.5866
+				"value": 47317799796.1913
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -8795,7 +8795,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.584308464789387
+				"value": 1.2824374019568
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -8824,8 +8824,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 151.131825017309
+				"year": 2025,
+				"value": 153.31847478709
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -8946,7 +8946,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 365254630179.737
+				"value": 365254631390.544
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -8987,8 +8987,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 97.1295066037455
+				"year": 2025,
+				"value": 103.968180219327
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -9154,7 +9154,7 @@
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
 				"year": 2022,
-				"value": 59.1248082166991
+				"value": 59.124808216699
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -9275,7 +9275,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1906453309985.88
+				"value": 1909685061758.43
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -9287,7 +9287,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.82495400578509
+				"value": 2.59201899063706
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -9316,8 +9316,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 130.260997343256
+				"year": 2025,
+				"value": 133.509306898953
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -9438,7 +9438,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 126358758448.356
+				"value": 126358758691.674
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -9450,7 +9450,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 9.7715182202934
+				"value": 9.7715182213808
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -9479,8 +9479,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 65.0825091944922
+				"year": 2025,
+				"value": 59.994548986344
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -9601,7 +9601,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 317039368819.607
+				"value": 318410038365.098
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -9613,7 +9613,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.173444509584499
+				"value": 0.842841033269124
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -9642,8 +9642,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 125.860954798649
+				"year": 2025,
+				"value": 125.014915542021
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -9758,7 +9758,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 6198013062.06553
+				"value": 6175050852.85705
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -9770,7 +9770,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.19546862124029
+				"value": 2.52360506920219
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -9924,7 +9924,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 501797600
+				"value": 514520300
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -9936,7 +9936,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.0626071425539
+				"value": 2.08074883320974
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -10074,8 +10074,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 4052937169.76536
+				"year": 2025,
+				"value": 4452035447.8026
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -10086,8 +10086,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 0.843716851362103
+				"year": 2025,
+				"value": 1.93753390684337
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -10214,7 +10214,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 3366315927447.33
+				"value": 3379842729586.78
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -10226,7 +10226,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.840949955479587
+				"value": 0.804517938987416
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -10255,8 +10255,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 116.687800394775
+				"year": 2025,
+				"value": 116.778786344422
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -10371,7 +10371,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 21427119323.2764
+				"value": 23752244220.0247
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -10383,7 +10383,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.47287961498321
+				"value": 3.23234337757987
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -10534,7 +10534,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 4002587541846.01
+				"value": 4008819486936.78
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -10546,7 +10546,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.38844207858726
+				"value": 1.31474048837619
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -10575,8 +10575,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 121.643331373201
+				"year": 2025,
+				"value": 123.242787068405
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -10691,7 +10691,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1420173228.56948
+				"value": 1460345625.92593
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -10703,7 +10703,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.41201
+				"value": 5.80000000000014
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -10848,7 +10848,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 38143612855.1367
+				"value": 39536648803.585
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -10860,7 +10860,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 7.46161504152039
+				"value": 8.43936456126573
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -10889,8 +10889,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 161.201784818537
+				"year": 2025,
+				"value": 155.143641255049
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -11029,7 +11029,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 114209905278.717
+				"value": 114209908310.227
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -11041,7 +11041,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.95441714756899
+				"value": 5.9544171575531
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -11070,8 +11070,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 113.647966704673
+				"year": 2025,
+				"value": 122.266776278714
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -11446,7 +11446,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 2593673987.53306
+				"value": 2801736134.52412
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -11458,7 +11458,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.89309208233146
+				"value": 5.73173332678456
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -11609,7 +11609,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 28346024753.2924
+				"value": 42451085899.5138
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -11621,7 +11621,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 7.44709668357611
+				"value": 7.27003895858205
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -11804,8 +11804,8 @@
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
-				"year": 2024,
-				"value": 2.92140227309103
+				"year": 2025,
+				"value": 2.36669518106645
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -11985,8 +11985,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 113.597610306796
+				"year": 2025,
+				"value": 115.73850037288
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -12157,8 +12157,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 112.520863034346
+				"year": 2025,
+				"value": 114.68693534596
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -12424,7 +12424,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 2527930272.92988
+				"value": 2525431818.31308
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -12436,7 +12436,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.81813762310792
+				"value": 5.73892586756253
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -12465,8 +12465,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 147.197631273872
+				"year": 2025,
+				"value": 131.265984000995
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -12587,7 +12587,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 27097477218.2254
+				"value": 26764944844.1247
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -12599,7 +12599,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 19.3360097091818
+				"value": 19.3095097204126
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -12750,7 +12750,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 427310315921.993
+				"value": 427062659202.166
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -12762,7 +12762,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.48764886355949
+				"value": 3.60731404670791
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -12791,8 +12791,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 364.848981963231
+				"year": 2025,
+				"value": 448.058051323431
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -12945,8 +12945,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 70.9397440517258
+				"year": 2025,
+				"value": 64.2404085100196
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -13067,7 +13067,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 105060182186.274
+				"value": 106247911303.786
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -13079,7 +13079,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.40307537181749
+				"value": 3.53848671294476
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -13108,8 +13108,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 121.732525659138
+				"year": 2025,
+				"value": 128.913792565797
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -13230,7 +13230,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 32077278409.2339
+				"value": 32077278491.0407
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -13434,8 +13434,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 104.58063059269
+				"year": 2025,
+				"value": 106.876964940932
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -13556,7 +13556,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1445642584163.81
+				"value": 1445642584144.51
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -13597,8 +13597,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 122.514946500491
+				"year": 2025,
+				"value": 112.983749307314
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -13719,7 +13719,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 721701359046.313
+				"value": 680748080792.328
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -13731,7 +13731,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 12.3375990291434
+				"value": 7.97045784062249
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -13760,8 +13760,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 112.638817343502
+				"year": 2025,
+				"value": 114.610065977284
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -13876,7 +13876,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 610777842873.595
+				"value": 616594871568.678
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -13888,7 +13888,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.93114966387968
+				"value": 3.48596227251134
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -13917,8 +13917,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 177.393104798636
+				"year": 2025,
+				"value": 187.203511207783
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -14160,7 +14160,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 3956067115771.63
+				"value": 3908963178796.46
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -14172,7 +14172,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 7.56666179284244
+				"value": 7.81882437165595
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -14201,8 +14201,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 79.3526921826412
+				"year": 2025,
+				"value": 84.9941458932848
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -14332,7 +14332,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 254367293538.462
+				"value": 229225210891.748
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -14344,7 +14344,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": -2.15574219066178
+				"value": -2.1557421906618
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -14373,8 +14373,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 100.080276677726
+				"year": 2025,
+				"value": 99.8826603747526
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -14495,7 +14495,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 362682115433.364
+				"value": 443227989277.014
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -14507,7 +14507,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": -2.82597163290347
+				"value": -0.982472688133171
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -14658,7 +14658,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 38582528789.0033
+				"value": 38470520937.5694
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -14670,7 +14670,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.27946207863934
+				"value": 1.08572212822919
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -14699,8 +14699,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 120.927513243653
+				"year": 2025,
+				"value": 119.54221550421
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -14815,7 +14815,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 2551556954100.35
+				"value": 2559414630840.19
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -14827,7 +14827,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.539583636778445
+				"value": 0.617711401685582
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -14856,8 +14856,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 132.575141676252
+				"year": 2025,
+				"value": 133.380817316259
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -14999,7 +14999,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.0816454877745656
+				"value": 0.200000000000074
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -15028,8 +15028,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 117.693907561175
+				"year": 2025,
+				"value": 115.213580738203
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -15191,8 +15191,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 69.6426153972396
+				"year": 2025,
+				"value": 74.0944114082115
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -15354,8 +15354,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 178.432441299977
+				"year": 2025,
+				"value": 190.186339087947
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -15511,8 +15511,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 126.477706000949
+				"year": 2025,
+				"value": 136.254170317284
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -15645,7 +15645,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 11.0960203357132
+				"value": 11.0960203288051
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -15674,8 +15674,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 107.49229509732
+				"year": 2025,
+				"value": 107.576208692104
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -15808,7 +15808,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.34932084572877
+				"value": 5.34932084570453
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -15837,8 +15837,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 116.091961125929
+				"year": 2025,
+				"value": 121.675682998783
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -15959,7 +15959,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 349227254.158833
+				"value": 382771502.639539
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -15971,7 +15971,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.22163588390501
+				"value": 5.27114273951645
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -16116,7 +16116,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1814920856.27026
+				"value": 1795766564.23615
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -16128,7 +16128,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.7544428489181
+				"value": 3.70000000941613
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -16279,7 +16279,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1183514814.81481
+				"value": 1173518518.51852
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -16291,7 +16291,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.68858456990016
+				"value": 2.12199636724625
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -16442,7 +16442,7 @@
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
 				"year": 2022,
-				"value": 24.1311041179361
+				"value": 24.131104117936
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -16557,7 +16557,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1872374961553.15
+				"value": 1881747723984.24
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -16569,7 +16569,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.00701840291242
+				"value": 1.13903989041719
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -16598,8 +16598,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 172.520241179065
+				"year": 2025,
+				"value": 180.722206806201
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -16761,8 +16761,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 167.68428501222
+				"year": 2025,
+				"value": 162.92735608162
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -16882,8 +16882,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 7765336505.34319
+				"year": 2025,
+				"value": 8116592466.36987
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -16894,8 +16894,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 3.75641197192778
+				"year": 2025,
+				"value": 3.22332223662882
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -17034,7 +17034,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 306239209650.024
+				"value": 306329810665.31
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -17046,7 +17046,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 6.5
+				"value": 6.49999999980726
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -17075,8 +17075,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 127.085151242164
+				"year": 2025,
+				"value": 132.991902514297
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -17197,7 +17197,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 18302970218.5902
+				"value": 18302970218.2848
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -17209,7 +17209,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.53760564766725
+				"value": 4.82892256504223
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -17359,8 +17359,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 25971643441.3408
+				"year": 2025,
+				"value": 36878382491.6201
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -17371,8 +17371,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": -7.07989192861814
+				"year": 2025,
+				"value": 4.22420002840735
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -17523,7 +17523,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 2656444444.44444
+				"value": 2656448148.14815
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -17535,7 +17535,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": -0.57407528214496
+				"value": -0.574561739700542
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -17709,8 +17709,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 128.901429646351
+				"year": 2025,
+				"value": 129.602771132376
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -17819,7 +17819,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 108825231671.196
+				"value": 108825231840.617
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -17831,7 +17831,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.9534339114043
+				"value": 4.95343391159982
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -17860,8 +17860,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 132.548743018664
+				"year": 2025,
+				"value": 136.063995433387
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -17982,7 +17982,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 5245938900
+				"value": 5216000000
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -17994,7 +17994,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.01656107992214
+				"value": 5.04835604957081
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -18023,8 +18023,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2022,
-				"value": 32.0638885570006
+				"year": 2025,
+				"value": 99.116329093737
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -18145,7 +18145,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 2573572920.05159
+				"value": 2518975653.19022
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -18157,7 +18157,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.98256080770996
+				"value": 3.87386662820519
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -18187,7 +18187,7 @@
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
 				"year": 2024,
-				"value": 70.328049309004
+				"value": 70.3280493090039
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -18308,7 +18308,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 95210150818.3512
+				"value": 96175331564.9532
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -18320,7 +18320,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.92007656461696
+				"value": 3.00321655543922
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -18349,8 +18349,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 138.728835196967
+				"year": 2025,
+				"value": 131.280387146378
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -18495,7 +18495,7 @@
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
 				"year": 2025,
-				"value": 2.25723817871725
+				"value": 2.25558784181066
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -18512,8 +18512,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 144.474949556306
+				"year": 2025,
+				"value": 147.431196570519
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -18628,7 +18628,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 48618869160.3254
+				"value": 49328176525.3274
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -18640,7 +18640,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.13786855731288
+				"value": 2.44262204760422
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -18652,7 +18652,7 @@
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
 				"year": 2025,
-				"value": 3.74577316751945
+				"value": 3.74577296511152
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -18669,8 +18669,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 121.262202363304
+				"year": 2025,
+				"value": 118.830638787327
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -18791,7 +18791,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 48098909613.6316
+				"value": 44553798501.5151
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -18803,7 +18803,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 13.3717080516958
+				"value": 15.8715649407
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -18814,8 +18814,8 @@
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
-				"year": 2025,
-				"value": 1.84166666666702
+				"year": 2024,
+				"value": 2.12615766885025
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -18832,8 +18832,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2022,
-				"value": 192.97309381967
+				"year": 2025,
+				"value": 210.626790309919
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -18954,7 +18954,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 182374250612.28
+				"value": 183972813706.512
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -18966,7 +18966,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.59524349182247
+				"value": 4.85881990797526
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -18995,8 +18995,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 153.057260079672
+				"year": 2025,
+				"value": 153.947149640769
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -19116,8 +19116,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 11125788838.2812
+				"year": 2025,
+				"value": 11974544303.8039
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -19128,8 +19128,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 8.51053758860212
+				"year": 2025,
+				"value": 1.74802790768329
 			},
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
@@ -19274,7 +19274,7 @@
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
 				"year": 2025,
-				"value": 7.75904124001158
+				"value": 7.75904124001151
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -19291,8 +19291,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 120.083487069521
+				"year": 2025,
+				"value": 119.027731328597
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -19413,7 +19413,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 9232801464.79257
+				"value": 9343898473.94732
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -19425,7 +19425,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.74455354258522
+				"value": 3.32859278081786
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -19454,8 +19454,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 221.687322527444
+				"year": 2025,
+				"value": 234.328440770061
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -19685,7 +19685,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 19620352035.7899
+				"value": 19478810485.9273
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -19697,7 +19697,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.002568866856
+				"value": 3.00257251699104
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -19848,7 +19848,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 308000000
+				"value": 303160600
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -19860,7 +19860,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.28310502283105
+				"value": 1.8089623291763
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -19999,7 +19999,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 19101199817.0174
+				"value": 20222114609.8816
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -20011,7 +20011,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.48706619829503
+				"value": 3.84830275185359
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -20040,8 +20040,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 108.38712260883
+				"year": 2025,
+				"value": 116.081014846804
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -20162,7 +20162,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 30069148580.7688
+				"value": 30134169939.2029
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -20174,7 +20174,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.59946842896643
+				"value": 5.60397586847519
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -20325,7 +20325,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 81665773809.5238
+				"value": 84501873571.4286
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -20337,7 +20337,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": -2.01184475795665
+				"value": -2.0118447579798
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -20366,8 +20366,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 114.329042129489
+				"year": 2025,
+				"value": 109.456229213554
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -20529,8 +20529,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 140.670025377351
+				"year": 2025,
+				"value": 144.388217565608
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -20651,7 +20651,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 52061007670.169
+				"value": 51640823381.8733
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -20663,7 +20663,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.67106705680436
+				"value": 3.91551318059878
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -20692,8 +20692,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 201.136947388589
+				"year": 2025,
+				"value": 207.091205486927
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -20944,7 +20944,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 11679910946.4371
+				"value": 12358009683.1811
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -20956,7 +20956,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.02891976567948
+				"value": 3.56449934577874
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -20985,8 +20985,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 92.0748946443443
+				"year": 2025,
+				"value": 92.4447396221871
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -21116,7 +21116,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 27771821560.9411
+				"value": 27898853474.2431
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -21128,7 +21128,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.96156139018959
+				"value": 4.72338304064701
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -21157,8 +21157,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 142.070062100751
+				"year": 2025,
+				"value": 147.251675360511
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -21279,7 +21279,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 16157804491.7614
+				"value": 17616574588.4941
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -21291,7 +21291,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.15157395305867
+				"value": 3.51041939188279
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -21320,8 +21320,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 172.68356921857
+				"year": 2025,
+				"value": 169.946699466994
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -21442,7 +21442,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 7741066860.6337
+				"value": 7742275184.53776
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -21454,7 +21454,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 6.31092335003081
+				"value": 6.31673233997515
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -21483,8 +21483,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 148.137074909198
+				"year": 2025,
+				"value": 156.06049736065
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -21605,7 +21605,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 14918276698.303
+				"value": 14139877624.6877
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -21617,7 +21617,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.88518707821663
+				"value": 2.46151986088149
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -21646,8 +21646,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 69.260530662121
+				"year": 2025,
+				"value": 75.2929989575137
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -21768,7 +21768,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1832641364775.52
+				"value": 1835039399229.88
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -21780,7 +21780,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.561683456144578
+				"value": 0.49702770288711
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -21809,8 +21809,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 116.486713265167
+				"year": 2025,
+				"value": 110.762343033447
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -21931,7 +21931,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 472193128644.597
+				"value": 472730756806.516
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -21943,7 +21943,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.17127082911057
+				"value": 5.15054685918102
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -21972,8 +21972,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 139.664651283564
+				"year": 2025,
+				"value": 138.381856074842
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -22094,7 +22094,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 22337997046.1913
+				"value": 23538139595.9205
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -22106,7 +22106,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": -0.523485382072337
+				"value": -0.168684989792453
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -22135,8 +22135,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 49.5047696961223
+				"year": 2025,
+				"value": 83.5699623590294
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -22269,7 +22269,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.73018153842335
+				"value": 1.73018153869818
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -22298,8 +22298,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 85.1648988113055
+				"year": 2025,
+				"value": 90.1600353852282
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -22419,8 +22419,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 8548919387.12607
+				"year": 2025,
+				"value": 8643129545.15262
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -22431,8 +22431,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": -13.4999999989747
+				"year": 2025,
+				"value": 0.699999999999989
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -22577,7 +22577,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 21646191388.2507
+				"value": 21229612234.7722
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -22589,7 +22589,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 7.00782960149
+				"value": 6.89275648334863
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -22761,7 +22761,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.01336180700973
+				"value": 4.01336180702789
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -22790,8 +22790,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 70.7619057835431
+				"year": 2025,
+				"value": 75.533082273298
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -22912,7 +22912,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 22237167113.0916
+				"value": 22237175864.1121
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -22924,7 +22924,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.92352556770889
+				"value": 4.92390712645854
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -22953,8 +22953,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 105.961143065351
+				"year": 2025,
+				"value": 109.097621377774
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -23075,7 +23075,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1332767651100.39
+				"value": 1322734530824.7
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -23087,7 +23087,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.78463214703797
+				"value": 1.56473281512986
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -23116,8 +23116,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 128.538765867661
+				"year": 2025,
+				"value": 134.8680662299
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -23273,8 +23273,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 109.348606513576
+				"year": 2025,
+				"value": 108.837323946291
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -23412,8 +23412,8 @@
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
-				"year": 2025,
-				"value": 2.65334269811436
+				"year": 2016,
+				"value": 8.7903433200464
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -23430,8 +23430,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 99.8471420273964
+				"year": 2025,
+				"value": 99.5090842706481
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -23759,8 +23759,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 130.093457083544
+				"year": 2025,
+				"value": 130.924071464436
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -23875,7 +23875,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 109604780696.23
+				"value": 109726984321.35
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -23887,7 +23887,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.39787382295398
+				"value": 2.31567708450471
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -23917,7 +23917,7 @@
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
 				"year": 2024,
-				"value": 120.61105087402
+				"value": 120.611050874019
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -24038,7 +24038,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 90462600000
+				"value": 90698788152.6334
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -24050,7 +24050,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.35030460627731
+				"value": 4.36626004351626
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -24079,8 +24079,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 156.586507591014
+				"year": 2025,
+				"value": 110.857240862278
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -24242,8 +24242,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 124.623544414599
+				"year": 2025,
+				"value": 126.213878637514
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -24363,8 +24363,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 6323716355.05009
+				"year": 2025,
+				"value": 6888999319.43148
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -24375,8 +24375,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 1.12638897730247
+				"year": 2025,
+				"value": 1.2
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -24509,7 +24509,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 32498658653.8415
+				"value": 33105616141.1727
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -24521,7 +24521,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.63792052319458
+				"value": 6.21393400154166
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -24550,8 +24550,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 38.7651796406789
+				"year": 2025,
+				"value": 49.2436134517571
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -24672,7 +24672,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 487086123720.417
+				"value": 487086127339.286
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -24684,7 +24684,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.40240158710621
+				"value": 4.40240386819445
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -24713,8 +24713,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 115.298749599352
+				"year": 2025,
+				"value": 120.46851599753
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -24835,7 +24835,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 407307214476.222
+				"value": 408629049469.252
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -24847,7 +24847,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.69842668749033
+				"value": 3.74360407556371
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -24876,8 +24876,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 76.8544559649986
+				"year": 2025,
+				"value": 78.582051358024
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -24998,7 +24998,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1035491784197.44
+				"value": 1041178199053.41
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -25010,7 +25010,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.5727250346774
+				"value": 3.8276172377935
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -25039,8 +25039,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 138.016156588197
+				"year": 2025,
+				"value": 141.155218897504
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -25214,8 +25214,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 126.426375391555
+				"year": 2025,
+				"value": 123.438246165953
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -25371,8 +25371,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 76.6918854204372
+				"year": 2025,
+				"value": 71.2751647114662
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -25487,7 +25487,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 346639825141.821
+				"value": 348643001618.407
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -25499,7 +25499,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.86448007464475
+				"value": 1.88397022250422
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -25528,8 +25528,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 124.129981203404
+				"year": 2025,
+				"value": 123.676808523839
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -25650,7 +25650,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 345000000
+				"value": 351677062.5
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -25662,7 +25662,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 6.28637654202731
+				"value": 5.95681011924796
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -25848,8 +25848,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 126.605481531224
+				"year": 2025,
+				"value": 131.169409494661
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -25970,7 +25970,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 215559615384.615
+				"value": 215559590919.661
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -25982,7 +25982,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.90166036660493
+				"value": 1.86780938974356
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -26011,8 +26011,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 153.612474384296
+				"year": 2025,
+				"value": 152.71291756542
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -26142,7 +26142,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 428677977854.826
+				"value": 431700170005.307
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -26154,7 +26154,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 0.677829835052762
+				"value": 0.756665998970661
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -26183,8 +26183,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 119.804862328273
+				"year": 2025,
+				"value": 120.500405898887
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -26305,7 +26305,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 99953324472.9042
+				"value": 101547466035.235
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -26317,7 +26317,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.03039196235113
+				"value": 2.14999018104265
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -26462,7 +26462,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 2561310169358.74
+				"value": 2561310169359.34
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -26474,7 +26474,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.00117656925738
+				"value": 1.00117656925254
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -26503,8 +26503,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 186.103787309059
+				"year": 2025,
+				"value": 193.015613831286
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -26625,7 +26625,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 16372132990.2271
+				"value": 16372132985.4512
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -26666,8 +26666,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 93.201462876722
+				"year": 2025,
+				"value": 93.9362459839466
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -26788,7 +26788,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1276942933333.33
+				"value": 1273554666666.67
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -26800,7 +26800,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.50246560191663
+				"value": 4.59460456247744
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -26829,8 +26829,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 159.541370566589
+				"year": 2025,
+				"value": 161.780869521344
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -27149,8 +27149,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 125.616862703001
+				"year": 2025,
+				"value": 128.668690079003
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -27271,7 +27271,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 60162634574.4689
+				"value": 60162634574.4599
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -27283,7 +27283,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.06427942935869
+				"value": 3.06427934232549
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -27434,7 +27434,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 668998664082.081
+				"value": 676540484618.291
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -27446,7 +27446,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.54316373266217
+				"value": 1.39683405129519
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -27475,8 +27475,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 140.686673016562
+				"year": 2025,
+				"value": 140.353299208108
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -27632,8 +27632,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 170.78256295407
+				"year": 2025,
+				"value": 167.46582634246
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -27763,7 +27763,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 79648204979.3618
+				"value": 80421666006.9983
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -27775,7 +27775,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.05992996255246
+				"value": 1.54472200714828
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -27804,8 +27804,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 130.86090177123
+				"year": 2025,
+				"value": 132.9104536832
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -27976,8 +27976,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 139.967676092657
+				"year": 2025,
+				"value": 137.598351452753
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -28279,7 +28279,7 @@
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
 				"year": 2025,
-				"value": 2.29519525025037
+				"value": 2.29519525025029
 			},
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
@@ -28290,8 +28290,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2022,
-				"value": 120.269873863303
+				"year": 2025,
+				"value": 134.04027165495
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -28406,7 +28406,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 37006536238.3731
+				"value": 42486288397.5256
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -28418,7 +28418,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 6.68227744849194
+				"value": 6.47114641752975
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -28569,7 +28569,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 12995200000.2658
+				"value": 13234000000
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -28581,7 +28581,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.99114404482197
+				"value": 3.0813328556073
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -28604,8 +28604,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 53.9579646939598
+				"year": 2025,
+				"value": 59.0561136426182
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -28726,7 +28726,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 4523657796.86421
+				"value": 4745177947.21276
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -28738,7 +28738,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.79169153226913
+				"value": 4.00975775472712
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -28767,8 +28767,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 142.122626416427
+				"year": 2025,
+				"value": 160.334922247401
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -28930,8 +28930,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 46.6152369503945
+				"year": 2025,
+				"value": 57.2456342665078
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -29046,7 +29046,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 981293586.906408
+				"value": 971563700.555236
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -29087,8 +29087,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 62.4367400312479
+				"year": 2025,
+				"value": 63.4807328910236
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -29221,7 +29221,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.90594189242583
+				"value": 3.90594176595913
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -29250,8 +29250,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 176.517423814642
+				"year": 2025,
+				"value": 189.014803700508
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -29372,7 +29372,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1887728480.44693
+				"value": 1894919827.03911
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -29384,7 +29384,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.40000000000001
+				"value": 3.49999999999999
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -29517,7 +29517,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2022,
-				"value": -0.20247264200475
+				"value": -0.202472898404949
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -29546,8 +29546,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 71.2231424453527
+				"year": 2025,
+				"value": 69.7694577846028
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -29668,7 +29668,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 5160679612.81734
+				"value": 5400996516.22365
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -29680,7 +29680,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 4.1939175580556
+				"value": 4.84145548158503
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -29709,8 +29709,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 139.833459658744
+				"year": 2025,
+				"value": 134.130860852079
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -29830,8 +29830,8 @@
 			"gdpCurrentUsd": {
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
-				"year": 2024,
-				"value": 1745378000
+				"year": 2025,
+				"value": 1839400000
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -29842,8 +29842,8 @@
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
-				"year": 2024,
-				"value": 5.63682517443362
+				"year": 2025,
+				"value": 4.40000000000001
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -29970,7 +29970,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 21472835225.4338
+				"value": 21465515792.7129
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -29982,7 +29982,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.58988021765651
+				"value": 5.90953157760828
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -30183,8 +30183,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 80.8035554767112
+				"year": 2025,
+				"value": 107.988830214148
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -30305,7 +30305,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 577009981112.015
+				"value": 576949980155.284
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -30317,7 +30317,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.44247444990198
+				"value": 2.44128345852519
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -30346,8 +30346,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 160.639312286761
+				"year": 2025,
+				"value": 153.979856118965
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -30510,7 +30510,7 @@
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
 				"year": 2023,
-				"value": 76.215892145748
+				"value": 76.2158921457479
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -30640,7 +30640,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1902180257.82737
+				"value": 2000599600
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -30652,7 +30652,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 6.97538939119629
+				"value": 6.91593203965735
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -30681,8 +30681,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 116.382391453038
+				"year": 2025,
+				"value": 97.9932563374284
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -30960,7 +30960,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 57502836548.0878
+				"value": 57278949476.0729
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -31001,8 +31001,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 117.606816067203
+				"year": 2025,
+				"value": 121.772977331064
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -31123,7 +31123,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 679218218.578017
+				"value": 683971011.823578
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -31135,7 +31135,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 2.79999999999998
+				"value": 4.40604019389828
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -31286,7 +31286,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1597293229287
+				"value": 1602859554620.12
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -31298,7 +31298,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.60462514082589
+				"value": 3.73749951566431
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -31327,8 +31327,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 107.826875714392
+				"year": 2025,
+				"value": 113.692052998636
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -31449,7 +31449,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 25942749718.4685
+				"value": 25925646607.4884
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -31461,7 +31461,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": -0.787768572727643
+				"value": -0.490595644226275
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -31490,8 +31490,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 118.786668099235
+				"year": 2025,
+				"value": 112.949300369584
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -31612,7 +31612,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 57345434.7234984
+				"value": 70232049.2681047
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -31624,7 +31624,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.63934426229508
+				"value": 5.26315789473684
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -31778,7 +31778,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 90143496090.4411
+				"value": 95897488049.9796
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -31790,7 +31790,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 5.85286828692739
+				"value": 5.94349490774924
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -31819,8 +31819,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 126.559163217786
+				"year": 2025,
+				"value": 149.818189910918
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -31953,7 +31953,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.82152376756284
+				"value": 1.82152376904871
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -31982,8 +31982,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2023,
-				"value": 133.38012811971
+				"year": 2025,
+				"value": 121.712052707956
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -32104,7 +32104,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 61985829288.1496
+				"value": 61985829290.0566
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -32145,8 +32145,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 83.165031466902
+				"year": 2025,
+				"value": 91.6280590167219
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -32317,8 +32317,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 113.190481805755
+				"year": 2025,
+				"value": 114.309431293035
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -32433,7 +32433,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 85347696277.6859
+				"value": 85346772165.8182
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -32474,8 +32474,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 145.501755749445
+				"year": 2025,
+				"value": 145.742089078816
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -32596,7 +32596,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 147038081129.405
+				"value": 169071621507.608
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -32608,7 +32608,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 7.69962477932913
+				"value": 7.83177618136253
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -32637,8 +32637,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 110.492018573638
+				"year": 2025,
+				"value": 111.377748908953
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -32768,7 +32768,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1255222222.22222
+				"value": 1195514814.81481
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -32780,7 +32780,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.3921670546227
+				"value": 1.21210764172666
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -32809,8 +32809,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 108.354536057883
+				"year": 2025,
+				"value": 111.72891397462
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -32954,8 +32954,8 @@
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
 				"name": "Inflation, consumer prices annual percent",
-				"year": 2016,
-				"value": 254.948534781816
+				"year": 2025,
+				"value": 252.040194942073
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -32972,8 +32972,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 71.0075917225029
+				"year": 2025,
+				"value": 77.3597659436707
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -33348,7 +33348,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 514697215165.065
+				"value": 514697215171.937
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -33389,8 +33389,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 127.606471743496
+				"year": 2025,
+				"value": 121.338239480578
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -33511,7 +33511,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 1353658840.63993
+				"value": 1343602742.5722
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -33523,7 +33523,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.05357824026483
+				"value": 3.66131983371156
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -33840,7 +33840,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 12456403306.8191
+				"value": 12481308383.7605
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -33852,7 +33852,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.59217142544483
+				"value": 3.7805690702305
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -34145,7 +34145,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 427184325997.307
+				"value": 449658292723.544
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -34157,7 +34157,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 1.11462608103956
+				"value": 0.946095016080207
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -34186,8 +34186,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 179.336329840585
+				"year": 2025,
+				"value": 181.191035879029
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -34308,7 +34308,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 28879806220.1264
+				"value": 31278084482.3512
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -34320,7 +34320,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 3.75772836763902
+				"value": 5.38627146575206
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -34349,8 +34349,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 108.704779873813
+				"year": 2025,
+				"value": 119.595731909383
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",
@@ -34471,7 +34471,7 @@
 				"code": "NY.GDP.MKTP.CD",
 				"name": "GDP current US dollars",
 				"year": 2025,
-				"value": 51215643905.5886
+				"value": 48763723498.0328
 			},
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
@@ -34483,7 +34483,7 @@
 				"code": "NY.GDP.MKTP.KD.ZG",
 				"name": "GDP growth annual percent",
 				"year": 2025,
-				"value": 8.10671343048909
+				"value": 8.28703005313353
 			},
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
@@ -34512,8 +34512,8 @@
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
 				"name": "Mobile cellular subscriptions per 100 people",
-				"year": 2024,
-				"value": 94.2451753366358
+				"year": 2025,
+				"value": 98.9864015227604
 			},
 			"electricityAccessPercent": {
 				"code": "EG.ELC.ACCS.ZS",

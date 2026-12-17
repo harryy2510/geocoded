@@ -1052,7 +1052,7 @@
 			"alertStatus": [
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-12-15T13:29:16Z",
+			"updatedAt": "2026-12-16T16:47:27Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/ecuador"
 		}
 	},
@@ -2702,7 +2702,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-12-10T15:42:23Z",
+			"updatedAt": "2026-12-17T10:43:21Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/nigeria"
 		}
 	},
@@ -2838,7 +2838,7 @@
 		"uk": {
 			"destination": "Panama",
 			"alertStatus": [],
-			"updatedAt": "2026-10-09T20:08:09Z",
+			"updatedAt": "2026-12-16T16:19:55Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/panama"
 		}
 	},
