@@ -603,15 +603,6 @@
 		"countryCode": "IL"
 	},
 	{
-		"name": "Asiana Airlines",
-		"iataDesignator": "OZ",
-		"accountingCode": "988",
-		"icaoCode": "AAR",
-		"countryName": "South Korea",
-		"controlledDuplicate": false,
-		"countryCode": "KR"
-	},
-	{
 		"name": "ASKY",
 		"iataDesignator": "KP",
 		"accountingCode": "032",
@@ -673,6 +664,15 @@
 		"countryName": "Austria",
 		"controlledDuplicate": false,
 		"countryCode": "AT"
+	},
+	{
+		"name": "avantiair",
+		"iataDesignator": "TT",
+		"accountingCode": null,
+		"icaoCode": "ATV",
+		"countryName": "Germany",
+		"controlledDuplicate": false,
+		"countryCode": "DE"
 	},
 	{
 		"name": "Avianca",
@@ -2898,6 +2898,15 @@
 		"countryCode": "CL"
 	},
 	{
+		"name": "Sky Angkor Airlines",
+		"iataDesignator": "ZA",
+		"accountingCode": "969",
+		"icaoCode": "SWM",
+		"countryName": "Cambodia",
+		"controlledDuplicate": false,
+		"countryCode": "KH"
+	},
+	{
 		"name": "Sky express",
 		"iataDesignator": "GQ",
 		"accountingCode": "633",
@@ -3150,6 +3159,15 @@
 		"countryCode": "KR"
 	},
 	{
+		"name": "TUI Airways",
+		"iataDesignator": "BY",
+		"accountingCode": "754",
+		"icaoCode": "TOM",
+		"countryName": "United Kingdom",
+		"controlledDuplicate": false,
+		"countryCode": "GB"
+	},
+	{
 		"name": "TUIfly",
 		"iataDesignator": "X3",
 		"accountingCode": "617",
@@ -3157,6 +3175,33 @@
 		"countryName": "Germany",
 		"controlledDuplicate": false,
 		"countryCode": "DE"
+	},
+	{
+		"name": "TUIfly Belgium",
+		"iataDesignator": "TB",
+		"accountingCode": "612",
+		"icaoCode": "JAF",
+		"countryName": "Belgium",
+		"controlledDuplicate": false,
+		"countryCode": "BE"
+	},
+	{
+		"name": "TUIfly Netherlands",
+		"iataDesignator": "OR",
+		"accountingCode": "178",
+		"icaoCode": "TFL",
+		"countryName": "Netherlands",
+		"controlledDuplicate": false,
+		"countryCode": "NL"
+	},
+	{
+		"name": "TUIfly Nordic",
+		"iataDesignator": "6B",
+		"accountingCode": "951",
+		"icaoCode": "BLX",
+		"countryName": "Sweden",
+		"controlledDuplicate": false,
+		"countryCode": "SE"
 	},
 	{
 		"name": "Tunisair",
