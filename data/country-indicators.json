@@ -86,7 +86,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 54291.5026031052
+				"value": 55144.3329236934
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -98,7 +98,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 53230
+				"value": 52180
 			},
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
@@ -224,8 +224,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 50273.5126243239
+				"year": 2025,
+				"value": 53364.9276893252
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -236,8 +236,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 51550
+				"year": 2025,
+				"value": 56770
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -254,7 +254,7 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
+				"year": 2025,
 				"value": 100
 			},
 			"mobileSubscriptionsPer100": {
@@ -284,8 +284,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 98.8099975585938
+				"year": 2025,
+				"value": 98.8499984741211
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -551,7 +551,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 24819.2454680158
+				"value": 23876.9748742257
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -563,7 +563,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 23790
+				"value": 23050
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -651,19 +651,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 2349580
+				"value": 2349622
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 1188396
+				"value": 1188417
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 1161184
+				"value": 1161205
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -717,7 +717,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 12998.147869552
+				"value": 12985.7321895831
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -729,7 +729,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 12060
+				"value": 12040
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -814,25 +814,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 3086700
+				"value": 3086600
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 1654215
+				"value": 1654161
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 1432485
+				"value": 1432439
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 107.573210777534
+				"value": 107.580303127017
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -880,7 +880,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 9474.01849300368
+				"value": 9495.4079363298
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -892,7 +892,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 9020
+				"value": 9000
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -910,7 +910,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2024,
-				"value": 81.33930206
+				"value": 83.42620684
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -928,7 +928,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 2.47028185264546
+				"value": 2.47011899660481
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -939,8 +939,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2023,
-				"value": 99.8399963378906
+				"year": 2024,
+				"value": 99.870002746582
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -1052,7 +1052,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 3129.47662331063
+				"value": 3106.39970125349
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -1064,7 +1064,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 2860
+				"value": 2850
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -1224,7 +1224,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 14898.0885943842
+				"value": 14944.0845080863
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -1236,7 +1236,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 14650
+				"value": 14700
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -1283,7 +1283,7 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2020,
+				"year": 2025,
 				"value": 99.1399993896484
 			},
 			"healthExpenditurePercentGdp": {
@@ -1454,19 +1454,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 9208163
+				"value": 9206585
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 4673092
+				"value": 4672291
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 4535071
+				"value": 4534294
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -1520,7 +1520,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 62930.0351324599
+				"value": 63601.5242320024
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -1532,7 +1532,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 60360
+				"value": 60640
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -1611,19 +1611,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 27614411
+				"value": 27611026
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 13911645
+				"value": 13909940
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 13702766
+				"value": 13701086
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -1677,7 +1677,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 65129.7227990563
+				"value": 65368.7568025769
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -1689,7 +1689,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 64120
+				"value": 64360
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -1768,25 +1768,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 108785
+				"value": 109545
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 57403
+				"value": 57804
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 51382
+				"value": 51741
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 599.972222222222
+				"value": 600.088888888889
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -1833,8 +1833,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 38590.5650288641
+				"year": 2025,
+				"value": 39785.1871371891
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -1845,8 +1845,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 35200
+				"year": 2025,
+				"value": 38210
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -1876,7 +1876,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 5.14838649937497
+				"value": 5.14738557250778
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -1928,19 +1928,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 10246996
+				"value": 10243620
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 5222374
+				"value": 5220653
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 5024622
+				"value": 5022967
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -1994,7 +1994,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 7410.72281660142
+				"value": 7413.16517586786
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -2006,7 +2006,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 7360
+				"value": 7380
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -2157,7 +2157,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 10381.8460703874
+				"value": 10671.6428866236
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -2169,7 +2169,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 9940
+				"value": 9960
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -2186,8 +2186,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 86.10091103
+				"year": 2025,
+				"value": 90.10842515
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -2332,7 +2332,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 27080
+				"value": 27190
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -2580,25 +2580,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 11941781
+				"value": 11919402
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 6050530
+				"value": 6039191
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 5891251
+				"value": 5880211
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 388.880581303604
+				"value": 388.607939471808
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -2646,7 +2646,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 60750.2735864647
+				"value": 60864.3338700755
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -2658,7 +2658,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 59500
+				"value": 59680
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -2675,8 +2675,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 95.77579144
+				"year": 2025,
+				"value": 96.46077578
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -2694,7 +2694,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 7.30661519351762
+				"value": 7.31174141135378
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -2863,7 +2863,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2023,
-				"value": 41.5670909952631
+				"value": 41.5670928955078
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -2900,19 +2900,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 6433302
+				"value": 6430284
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 3320474
+				"value": 3318917
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 3112828
+				"value": 3111367
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -2966,7 +2966,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 20328.1667065538
+				"value": 20430.6571100195
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -2978,7 +2978,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 17780
+				"value": 17640
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -2995,8 +2995,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 82.438955
+				"year": 2025,
+				"value": 79.68352221
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -3063,19 +3063,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 1600366
+				"value": 1603260
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 607514
+				"value": 608612
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 992852
+				"value": 994648
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -3129,7 +3129,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 30596.5794898885
+				"value": 30541.3504558929
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -3141,7 +3141,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 28790
+				"value": 28740
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -3292,7 +3292,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 233.823013385395
+				"value": 253.803119388947
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -3304,7 +3304,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 240
+				"value": 250
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -3352,7 +3352,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2020,
-				"value": 71.3374789737041
+				"value": 71.3374786376953
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -3455,7 +3455,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1658.27312662991
+				"value": 1963.53435332687
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -3467,7 +3467,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 1600
+				"value": 1900
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -3626,8 +3626,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 142250.433195123
+				"year": 2025,
+				"value": 145922.081945628
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -3638,8 +3638,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 139370
+				"year": 2025,
+				"value": 149760
 			},
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
@@ -3766,7 +3766,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 32234.6428368582
+				"value": 32159.7898104977
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -3778,7 +3778,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 34790
+				"value": 34830
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -3825,8 +3825,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2011,
-				"value": 96.0899963378906
+				"year": 2021,
+				"value": 96.379997253418
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -3988,8 +3988,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 96.7300033569336
+				"year": 2025,
+				"value": 95.629997253418
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -4113,7 +4113,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 10550
+				"value": 10570
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -4130,8 +4130,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 84.46347227
+				"year": 2025,
+				"value": 84.92315026
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -4160,8 +4160,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 94.7399978637695
+				"year": 2025,
+				"value": 95.0896835327148
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -4263,8 +4263,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 39455.4466548546
+				"year": 2025,
+				"value": 42722.8043361214
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -4275,8 +4275,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 37020
+				"year": 2025,
+				"value": 41190
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -4421,7 +4421,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 4492.78400306618
+				"value": 4586.59102378549
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -4433,7 +4433,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 4310
+				"value": 4390
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -4593,7 +4593,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 7778.1151090571
+				"value": 7777.22984257266
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -4605,7 +4605,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 7390
+				"value": 7510
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -4690,19 +4690,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 9085991
+				"value": 9082690
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 4852925
+				"value": 4851162
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 4233066
+				"value": 4231528
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -4756,7 +4756,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 10279.2547190723
+				"value": 10282.9905968604
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -4768,7 +4768,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 9160
+				"value": 9200
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -4785,8 +4785,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 94.26182128
+				"year": 2025,
+				"value": 95.5295344
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -4919,7 +4919,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 7865.47937690933
+				"value": 7884.28095349638
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -4931,7 +4931,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 7530
+				"value": 7540
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -5082,7 +5082,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 55697.6639660837
+				"value": 55728.4366779295
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -5094,7 +5094,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 56420
+				"value": 55690
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -5248,7 +5248,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 806.776000708534
+				"value": 822.755787804632
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -5260,7 +5260,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 720
+				"value": 730
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -5411,7 +5411,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 556.131398031455
+				"value": 873.585920429879
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -5423,7 +5423,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 560
+				"value": 860
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -5671,25 +5671,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 9092436
+				"value": 9087659
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 4574140
+				"value": 4571737
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 4518296
+				"value": 4515922
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 227.933848026418
+				"value": 227.960727549208
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -5737,7 +5737,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 114769.012314293
+				"value": 114829.341555501
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -5749,7 +5749,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 110330
+				"value": 107200
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -5785,7 +5785,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 3.74568795220564
+				"value": 3.7452462870743
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -6125,8 +6125,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2017,
-				"value": 96.4000015258789
+				"year": 2024,
+				"value": 98.0100021362305
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -6229,7 +6229,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1972.3815800786
+				"value": 1982.67306914459
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -6241,7 +6241,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 1860
+				"value": 1850
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -6422,7 +6422,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2025,
-				"value": 91.6
+				"value": 91.8
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -6555,7 +6555,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 8561.62091854449
+				"value": 8555.73289706839
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -6614,8 +6614,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 95.3399963378906
+				"year": 2025,
+				"value": 95.4899978637695
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -6747,8 +6747,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 87.17019653
+				"year": 2025,
+				"value": 89.95280918
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -6777,8 +6777,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2011,
-				"value": 97.4100036621094
+				"year": 2025,
+				"value": 98.0400009155273
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -7144,19 +7144,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 156263
+				"value": 157060
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 81811
+				"value": 82228
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 74452
+				"value": 74832
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -7209,8 +7209,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 22832.895498987
+				"year": 2025,
+				"value": 24324.741325578
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -7222,7 +7222,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2024,
-				"value": 22570
+				"value": 22560
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -7234,7 +7234,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2017,
-				"value": 68.1272162511339
+				"value": 68.1272162511
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -7358,7 +7358,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 41783.08984375
+				"value": 43879.5078125
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -7370,7 +7370,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 36110
+				"value": 36710
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -7455,19 +7455,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 10886878
+				"value": 10912670
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 5517651
+				"value": 5530722
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 5369227
+				"value": 5381948
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -7521,7 +7521,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 35917.2724081665
+				"value": 35832.3822493006
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -7533,7 +7533,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 32960
+				"value": 33560
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -7550,8 +7550,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 87.68776014
+				"year": 2025,
+				"value": 88.46604907
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -7576,6 +7576,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 1.36
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2016,
+				"value": 99.8300018310547
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -7612,19 +7618,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 83491249
+				"value": 83522129
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 42261807
+				"value": 42277438
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 41229442
+				"value": 41244691
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -7678,7 +7684,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 60496.4350820414
+				"value": 61283.111169914
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -7690,7 +7696,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 60200
+				"value": 60170
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -7707,8 +7713,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 93.49999579
+				"year": 2025,
+				"value": 94.58132765
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -7835,7 +7841,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 3905.604954681
+				"value": 3791.46135497216
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -7847,7 +7853,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 3960
+				"value": 3880
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -7992,7 +7998,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 76970.1535217919
+				"value": 78371.628367809
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -8004,7 +8010,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 77190
+				"value": 78340
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -8149,7 +8155,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 10989.0431185083
+				"value": 11206.7525921878
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -8161,7 +8167,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 10690
+				"value": 10810
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -8359,8 +8365,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 94.0299987792969
+				"year": 2025,
+				"value": 94.3472518920898
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -8655,8 +8661,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 77.17273115
+				"year": 2025,
+				"value": 80.07074816
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -8685,8 +8691,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 93.4899978637695
+				"year": 2025,
+				"value": 93.6500015258789
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -8723,19 +8729,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 1366475
+				"value": 1365370
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 716019
+				"value": 715440
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 650456
+				"value": 649930
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -8789,7 +8795,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 34417.6320815138
+				"value": 34655.6609535813
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -8801,7 +8807,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 32310
+				"value": 32680
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -8952,7 +8958,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 3085.80712036204
+				"value": 3085.80713059139
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -9011,8 +9017,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2022,
-				"value": 79.4531619498685
+				"year": 2024,
+				"value": 80.3600006103516
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -9215,25 +9221,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 49355143
+				"value": 49359198
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 25128973
+				"value": 25131038
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 24226170
+				"value": 24228160
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 97.7591687574834
+				"value": 97.8095124227427
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -9281,7 +9287,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 38627.2472148623
+				"value": 38689.5480303069
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -9293,7 +9299,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 37120
+				"value": 37230
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -9310,8 +9316,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 95.7574516
+				"year": 2025,
+				"value": 96.30618568
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -9329,7 +9335,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 4.50540688376633
+				"value": 4.50308789974939
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -9444,7 +9450,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 932.729352775179
+				"value": 932.729354571255
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -9503,8 +9509,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2022,
-				"value": 60.4599990844727
+				"year": 2024,
+				"value": 58.2400016784668
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -9541,19 +9547,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 5646436
+				"value": 5644426
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 2854293
+				"value": 2853277
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 2792143
+				"value": 2791149
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -9607,7 +9613,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 56148.580949046
+				"value": 56411.4116059095
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -9619,7 +9625,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 55250
+				"value": 55670
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -9636,8 +9642,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 93.72405196
+				"year": 2025,
+				"value": 94.12793151
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -9764,7 +9770,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 6642.00449450523
+				"value": 6617.39739941858
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -9776,7 +9782,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 6230
+				"value": 6200
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -9930,7 +9936,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 4414.00737137479
+				"value": 4525.92120193872
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -9942,7 +9948,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 4760
+				"value": 4810
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -10015,25 +10021,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 54900
+				"value": 54862
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 26558
+				"value": 26540
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 28342
+				"value": 28322
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 39.8832116788321
+				"value": 39.870802919708
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -10080,8 +10086,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 74175.2776311377
+				"year": 2025,
+				"value": 81149.7110532354
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -10092,14 +10098,14 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 73120
+				"year": 2025,
+				"value": 80460
 			},
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2017,
-				"value": 97.5819589384468
+				"value": 97.5819589384
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -10117,7 +10123,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 0.0384333821376281
+				"value": 0.0384453435366055
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -10154,25 +10160,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 68720337
+				"value": 68997455
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 35404381
+				"value": 35547151
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 33315956
+				"value": 33450304
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 127.194828833844
+				"value": 127.611006586882
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -10220,7 +10226,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 48985.7307807924
+				"value": 48985.0347318866
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -10232,7 +10238,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 48630
+				"value": 48640
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -10249,8 +10255,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 88.65381638
+				"year": 2025,
+				"value": 89.58614784
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -10268,7 +10274,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 4.00355772602595
+				"value": 3.9905009239276
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -10377,7 +10383,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 8263.03321595
+				"value": 9159.68124236914
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -10389,7 +10395,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 8090
+				"value": 8970
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -10474,19 +10480,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 69487000
+				"value": 69502000
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 35261705
+				"value": 35269317
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 34225295
+				"value": 34232683
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -10540,7 +10546,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 57601.9621201954
+				"value": 57679.1960941668
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -10552,7 +10558,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 54550
+				"value": 54420
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -10697,7 +10703,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 12106.8790105068
+				"value": 12449.3459325501
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -10709,7 +10715,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 11660
+				"value": 12070
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -10806,7 +10812,7 @@
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 66.70138913188
+				"value": 68.4536197907555
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -10854,7 +10860,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 9691.53472415196
+				"value": 10045.4775013517
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -10866,7 +10872,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 8990
+				"value": 9130
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -10902,7 +10908,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 3.53241610924853
+				"value": 3.44199564900917
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -11035,7 +11041,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 3257.1588903576
+				"value": 3257.1589768134
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -11192,7 +11198,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2016,
-				"value": 94.4444715818151
+				"value": 94.4444715818
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -11331,7 +11337,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2017,
-				"value": 69.4824617821988
+				"value": 69.4824617822
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -11452,7 +11458,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 919.060423427951
+				"value": 992.786607147291
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -11464,7 +11470,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 930
+				"value": 970
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -11482,7 +11488,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2024,
-				"value": 49.49430084
+				"value": 57.1003917
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -11511,8 +11517,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2021,
-				"value": 51.6399993896484
+				"year": 2025,
+				"value": 58.3899993896484
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -11615,7 +11621,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1877.2541220972
+				"value": 2811.38102030015
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -11627,7 +11633,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 1730
+				"value": 2730
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -11846,8 +11852,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2000,
-				"value": 88.3099975585938
+				"year": 2023,
+				"value": 88.9423294067383
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -11884,25 +11890,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 10413962
+				"value": 10369461
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 5367892
+				"value": 5344954
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 5046070
+				"value": 5024507
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 80.7225290923196
+				"value": 80.4813809154383
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -11950,7 +11956,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 26948.0070432791
+				"value": 27063.6556060571
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -11962,7 +11968,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 25360
+				"value": 25610
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -11979,8 +11985,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 86.26968886
+				"year": 2025,
+				"value": 89.15316116
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -11998,7 +12004,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 5.04642227577271
+				"value": 5.06154298465884
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -12134,7 +12140,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 6360
+				"value": 6350
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -12181,8 +12187,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 82.1100006103516
+				"year": 2025,
+				"value": 84.1761245727539
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -12303,7 +12309,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2017,
-				"value": 80.5054655600831
+				"value": 80.5054655601
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -12430,7 +12436,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1123.76679992349
+				"value": 1122.65613623963
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -12593,7 +12599,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 32413.7930757518
+				"value": 32016.020416759
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -12605,7 +12611,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 28470
+				"value": 28260
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -12756,7 +12762,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 56983.0663059906
+				"value": 56950.0405662385
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -12768,7 +12774,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 62500
+				"value": 62540
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -12811,6 +12817,12 @@
 				"name": "Fertility rate, total births per woman",
 				"year": 2024,
 				"value": 0.841
+			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2021,
+				"value": 95.129997253418
 			}
 		}
 	},
@@ -13007,25 +13019,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 3876200
+				"value": 3874993
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 2005676
+				"value": 2005051
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 1870524
+				"value": 1869942
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 69.0886347390994
+				"value": 69.0892244460329
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -13073,7 +13085,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 27103.9116109268
+				"value": 27418.8653511853
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -13085,7 +13097,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 25360
+				"value": 25020
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -13102,8 +13114,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 83.63240029
+				"year": 2025,
+				"value": 85.90072913
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -13121,7 +13133,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 4.83151414825927
+				"value": 4.8314729091599
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -13132,8 +13144,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2001,
-				"value": 98.1500015258789
+				"year": 2011,
+				"value": 99.129997253418
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -13236,7 +13248,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 2694.18969101404
+				"value": 2694.18969788505
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -13333,19 +13345,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 9514251
+				"value": 9513965
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 4942201
+				"value": 4942052
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 4572050
+				"value": 4571913
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -13399,7 +13411,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 25907.4743259406
+				"value": 25908.2531324274
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -13411,7 +13423,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 23850
+				"value": 24040
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -13428,8 +13440,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 93.77898628
+				"year": 2025,
+				"value": 92.80462302
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -13458,8 +13470,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 1980,
-				"value": 98.8600006103516
+				"year": 2022,
+				"value": 99.5800018310547
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -13562,7 +13574,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 5059.62596411213
+				"value": 5059.62596404457
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -13591,8 +13603,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 72.78075544
+				"year": 2025,
+				"value": 77.63236222
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -13659,25 +13671,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 5484367
+				"value": 5475422
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 2769497
+				"value": 2764980
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 2714870
+				"value": 2710442
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 78.3247205690231
+				"value": 78.327478589055
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -13725,7 +13737,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 131592.462547877
+				"value": 124327.966098746
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -13737,7 +13749,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 87360
+				"value": 87070
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -13773,7 +13785,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 6.03605774131313
+				"value": 6.03584520328096
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -13882,7 +13894,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 60336.8477964194
+				"value": 60911.4940104199
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -13894,7 +13906,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 56180
+				"value": 56630
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -14166,7 +14178,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 2702.47987141553
+				"value": 2670.30209540351
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -14178,7 +14190,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 2760
+				"value": 2750
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -14225,8 +14237,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 78.1625330351403
+				"year": 2025,
+				"value": 78.1665420532227
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -14338,7 +14350,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 5409.67899716967
+				"value": 4874.9774066192
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -14350,7 +14362,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 5690
+				"value": 5170
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -14397,8 +14409,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2021,
-				"value": 84.0648941705243
+				"year": 2025,
+				"value": 85.5999984741211
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -14501,7 +14513,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 3924.38017821898
+				"value": 4795.92199762093
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -14513,7 +14525,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 4650
+				"value": 5070
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -14560,8 +14572,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2023,
-				"value": 88.9168161136597
+				"year": 2024,
+				"value": 89.2395706176758
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -14598,19 +14610,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 392404
+				"value": 391884
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 191342
+				"value": 191088
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 201062
+				"value": 200796
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -14664,7 +14676,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 98323.4849517418
+				"value": 98168.1337782849
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -14676,7 +14688,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 89220
+				"value": 89070
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -14755,25 +14767,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 58915656
+				"value": 58943146
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 30100972
+				"value": 30115017
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 28814684
+				"value": 28828129
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 199.353117814149
+				"value": 199.368818476938
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -14821,7 +14833,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 43308.6403060733
+				"value": 43421.7513744548
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -14850,8 +14862,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 89.2207202
+				"year": 2025,
+				"value": 90.31610826
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -14869,7 +14881,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 5.07573834102673
+				"value": 5.07533861725495
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -15005,7 +15017,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 7790
+				"value": 7840
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -15215,8 +15227,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 94.4400024414062
+				"year": 2025,
+				"value": 94.0699996948242
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -15331,7 +15343,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 38340
+				"value": 38430
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -15651,7 +15663,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 2800
+				"value": 2820
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -15861,8 +15873,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2021,
-				"value": 71.9300003051758
+				"year": 2019,
+				"value": 87.6600036621094
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -15965,7 +15977,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 2558.66636011102
+				"value": 2804.4333761176
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -15977,7 +15989,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 3930
+				"value": 3970
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -16019,7 +16031,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2020,
-				"value": 98.6079816424987
+				"value": 98.6079788208008
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -16122,7 +16134,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 2055.75921566281
+				"value": 2034.06316636536
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -16134,7 +16146,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 1950
+				"value": 1910
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -16181,8 +16193,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2021,
-				"value": 75.6201980162165
+				"year": 2024,
+				"value": 76.870002746582
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -16285,7 +16297,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 25223.0257622185
+				"value": 25009.9850500515
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -16297,7 +16309,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 24530
+				"value": 24370
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -16563,7 +16575,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 36226.9663637512
+				"value": 36408.3118507925
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -16575,7 +16587,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 37880
+				"value": 37960
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -16592,8 +16604,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 97.89563777
+				"year": 2025,
+				"value": 96.09182149
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -16888,8 +16900,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 104292.900672109
+				"year": 2025,
+				"value": 107016.935635909
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -16913,7 +16925,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2017,
-				"value": 81.0676932508161
+				"value": 81.0676932508
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -16942,8 +16954,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2017,
-				"value": 98.870002746582
+				"year": 2025,
+				"value": 99.1500015258789
 			},
 			"forestAreaPercent": {
 				"code": "AG.LND.FRST.ZS",
@@ -17040,7 +17052,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 14692.1331757237
+				"value": 14696.4798502856
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -17052,7 +17064,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 13740
+				"value": 13750
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -17099,8 +17111,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2009,
-				"value": 99.7300033569336
+				"year": 2021,
+				"value": 99.8600006103516
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -17203,7 +17215,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 2324.76353098791
+				"value": 2324.76353094911
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -17365,8 +17377,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 4473.27134441128
+				"year": 2025,
+				"value": 6304.62100293689
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -17377,8 +17389,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 3560
+				"year": 2025,
+				"value": 5320
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -17426,7 +17438,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2019,
-				"value": 92.0099744752418
+				"value": 92.0099716186523
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -17529,7 +17541,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 14745.8184305461
+				"value": 14745.8389896594
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -17585,6 +17597,12 @@
 				"year": 2024,
 				"value": 1.385
 			},
+			"adultLiteracyRatePercent": {
+				"code": "SE.ADT.LITR.ZS",
+				"name": "Literacy rate, adult total percent of people ages 15 and above",
+				"year": 2016,
+				"value": 92.4499969482422
+			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
 				"name": "Current health expenditure percent of GDP",
@@ -17620,25 +17638,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 41024
+				"value": 41057
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 20634
+				"value": 20650
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 20390
+				"value": 20407
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 252.8125
+				"value": 252.81875
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -17686,7 +17704,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2024,
-				"value": 220167.225473557
+				"value": 220161.782660636
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -17825,7 +17843,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 5002.07904353724
+				"value": 5002.07905132456
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -17855,7 +17873,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2024,
-				"value": 54.59
+				"value": 49.9
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -17988,7 +18006,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 915.328972645548
+				"value": 910.105133195352
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -18048,7 +18066,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2010,
-				"value": 59.4030316392756
+				"value": 59.4030303955078
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -18151,7 +18169,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1088.96276223185
+				"value": 1065.8608753304
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -18163,7 +18181,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 1280
+				"value": 1290
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -18248,19 +18266,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 2888774
+				"value": 2889128
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 1524547
+				"value": 1524734
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 1364227
+				"value": 1364394
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -18314,7 +18332,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 32958.6706396386
+				"value": 33288.7056457704
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -18326,7 +18344,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 30500
+				"value": 30870
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -18411,19 +18429,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 686970
+				"value": 686466
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 341071
+				"value": 340821
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 345899
+				"value": 345645
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -18477,7 +18495,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 147252.179121515
+				"value": 147360.290955571
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -18489,7 +18507,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 95720
+				"value": 95170
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -18568,25 +18586,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 1847785
+				"value": 1852831
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 990297
+				"value": 993002
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 857488
+				"value": 859829
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 29.9875301301623
+				"value": 30.0429053511168
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -18634,7 +18652,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 26311.9730706362
+				"value": 26623.1386053706
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -18646,7 +18664,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 24980
+				"value": 25170
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -18663,8 +18681,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 92.70757011
+				"year": 2025,
+				"value": 94.42774547
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -18682,7 +18700,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 3.647774745944
+				"value": 3.64105115079938
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -18797,7 +18815,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 6448.82415074121
+				"value": 5973.51611693085
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -18809,7 +18827,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 7250
+				"value": 7260
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -18856,8 +18874,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 1984,
-				"value": 60.1599998474121
+				"year": 2006,
+				"value": 86.7099990844727
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -18960,7 +18978,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 4672.46826171875
+				"value": 4713.423828125
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -18972,7 +18990,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 4360
+				"value": 4400
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -18990,7 +19008,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2024,
-				"value": 91.2
+				"value": 91.18130964
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -19122,8 +19140,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 288001.574856495
+				"year": 2025,
+				"value": 312316.953230325
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -19190,25 +19208,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 2360527
+				"value": 2377108
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 1274954
+				"value": 1283910
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 1085573
+				"value": 1093198
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 83.5090902770536
+				"value": 83.500538811833
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -19256,7 +19274,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 8621.71721623786
+				"value": 8561.57830241382
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -19268,7 +19286,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 8050
+				"value": 8000
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -19304,7 +19322,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 3.41675873098598
+				"value": 3.41710864841011
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -19353,19 +19371,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 623129
+				"value": 623115
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 323108
+				"value": 323101
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 300021
+				"value": 300014
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -19419,7 +19437,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 14816.8380299947
+				"value": 14995.4638773699
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -19431,7 +19449,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 14150
+				"value": 14270
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -19448,8 +19466,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 88.88258428
+				"year": 2025,
+				"value": 94.10788648
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -19691,7 +19709,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 599.265294255357
+				"value": 594.942184334952
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -19703,7 +19721,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 560
+				"value": 550
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -19854,7 +19872,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 8489.05793506422
+				"value": 8355.67499035334
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -19866,7 +19884,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 9710
+				"value": 10010
 			},
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
@@ -19902,7 +19920,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2021,
-				"value": 95.7629302411191
+				"value": 95.7382583618164
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -19939,19 +19957,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 1820909
+				"value": 1820509
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 934812
+				"value": 934606
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 886097
+				"value": 885903
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -20005,7 +20023,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 10489.9255355525
+				"value": 11107.9454206937
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -20017,7 +20035,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 9490
+				"value": 10220
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -20168,7 +20186,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1193.27601004701
+				"value": 1195.85634340602
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -20331,7 +20349,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1488.87527836542
+				"value": 1540.58113536651
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -20343,7 +20361,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 1320
+				"value": 1350
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -20391,7 +20409,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2020,
-				"value": 93.527395549521
+				"value": 93.5273971557617
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -20428,25 +20446,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 3568978
+				"value": 3572835
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 1790576
+				"value": 1792511
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 1778402
+				"value": 1780324
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 2.26165292694361
+				"value": 2.2678864814681
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -20494,7 +20512,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 7108.22743246244
+				"value": 7100.55385302006
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -20506,7 +20524,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 6210
+				"value": 6300
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -20542,7 +20560,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 7.84665630954259
+				"value": 7.82508884558876
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -20657,7 +20675,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 75901.7461294198
+				"value": 75289.1432889245
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -20668,8 +20686,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 69920
+				"year": 2025,
+				"value": 76950
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -20716,8 +20734,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2016,
-				"value": 96.5400009155273
+				"year": 2021,
+				"value": 97.4499969482422
 			}
 		}
 	},
@@ -20950,7 +20968,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 2197.51046251309
+				"value": 2325.09097878974
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -20962,7 +20980,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 2210
+				"value": 2230
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -21056,19 +21074,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 579704
+				"value": 581252
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 278675
+				"value": 279419
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 301029
+				"value": 301833
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -21122,7 +21140,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 47906.9000057635
+				"value": 47997.8623286339
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -21134,7 +21152,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 41440
+				"value": 40640
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -21285,7 +21303,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 12991.2935987166
+				"value": 14164.1825657384
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -21297,7 +21315,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 14040
+				"value": 15080
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -21344,8 +21362,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2023,
-				"value": 94.2877776512134
+				"year": 2022,
+				"value": 93.0800018310547
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -21448,7 +21466,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 14614.7208116541
+				"value": 14617.002062653
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -21460,7 +21478,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 12950
+				"value": 12990
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -21611,7 +21629,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 671.506847203876
+				"value": 636.469267571822
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -21623,7 +21641,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 600
+				"value": 590
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -21670,8 +21688,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2020,
-				"value": 70.1500015258789
+				"year": 2024,
+				"value": 74.9300003051758
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -21774,7 +21792,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 13889.2339628708
+				"value": 13907.4082015559
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -21786,7 +21804,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 13730
+				"value": 13720
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -21833,8 +21851,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 95.5500030517578
+				"year": 2025,
+				"value": 96.010139465332
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -21937,7 +21955,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 13124.5554178269
+				"value": 13139.4987327064
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -21949,7 +21967,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 12380
+				"value": 12400
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -21966,8 +21984,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 98.0206059
+				"year": 2025,
+				"value": 98.28006046
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -22100,7 +22118,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 626.914419215727
+				"value": 660.596341009509
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -22112,7 +22130,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 570
+				"value": 590
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -22160,7 +22178,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2022,
-				"value": 61.6653441678133
+				"value": 61.6653442382812
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -22425,8 +22443,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 29213.1923192946
+				"year": 2025,
+				"value": 29265.7086920616
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -22437,8 +22455,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 30070
+				"year": 2025,
+				"value": 30540
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -22456,7 +22474,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2017,
-				"value": 82.0058408035186
+				"value": 82.0058408035
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -22583,7 +22601,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 775.353622143879
+				"value": 760.432006153064
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -22595,7 +22613,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 750
+				"value": 740
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -22612,8 +22630,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 15.55760002
+				"year": 2025,
+				"value": 39.46909388
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -22918,7 +22936,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 3173.33724815085
+				"value": 3173.33849695827
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -22978,7 +22996,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2014,
-				"value": 87.327180649097
+				"value": 87.3271789550781
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -23015,19 +23033,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 18087633
+				"value": 18087118
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 9100258
+				"value": 9099999
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 8987375
+				"value": 8987119
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -23081,7 +23099,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 73683.917132794
+				"value": 73131.3043252498
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -23093,7 +23111,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 68530
+				"value": 68490
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -23190,7 +23208,7 @@
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 15.2971120322837
+				"value": 15.2970928157685
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -23250,7 +23268,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 97310
+				"value": 97230
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -23286,7 +23304,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 7.17830173255862
+				"value": 7.17831075008542
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -23454,8 +23472,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2019,
-				"value": 68.7099990844727
+				"year": 2021,
+				"value": 71.5999984741211
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -23736,7 +23754,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 46630
+				"value": 48520
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -23881,7 +23899,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 19947.3966227092
+				"value": 19969.6369316036
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -23892,8 +23910,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 19520
+				"year": 2025,
+				"value": 19510
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -23940,8 +23958,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2022,
-				"value": 97.3399963378906
+				"year": 2024,
+				"value": 97.3600006103516
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -24044,7 +24062,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 19789.7308555826
+				"value": 19841.3997217427
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -24056,7 +24074,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 19140
+				"value": 19100
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -24103,8 +24121,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 96.2276533152296
+				"year": 2025,
+				"value": 96.5456848144531
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -24219,7 +24237,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 8430
+				"value": 8420
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -24369,8 +24387,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 22439.8838746025
+				"year": 2025,
+				"value": 24388.8599275361
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -24381,8 +24399,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 24100
+				"year": 2025,
+				"value": 25940
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -24394,7 +24412,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2017,
-				"value": 72.7038953132942
+				"value": 72.7038953133
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -24515,7 +24533,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 3019.5309140573
+				"value": 3075.92483837388
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -24527,7 +24545,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 2890
+				"value": 3020
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -24574,8 +24592,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2022,
-				"value": 87.0046890533686
+				"year": 2017,
+				"value": 70.0599975585938
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -24678,7 +24696,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 4170.72347271451
+				"value": 4170.72350370143
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -24841,7 +24859,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1595.90912252837
+				"value": 1601.08832989048
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -24871,7 +24889,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2024,
-				"value": 57.253
+				"value": 57.25275059
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -24900,8 +24918,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2021,
-				"value": 58.8600006103516
+				"year": 2025,
+				"value": 60.8699989318848
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -24938,19 +24956,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 36435861
+				"value": 36415130
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 18790638
+				"value": 18779946
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 17645223
+				"value": 17635184
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -25004,7 +25022,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 28419.5777395638
+				"value": 28591.9121819256
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -25016,7 +25034,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 25520
+				"value": 25670
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -25033,8 +25051,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 88.58496367
+				"year": 2025,
+				"value": 89.65309231
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -25389,8 +25407,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 97.9389541214558
+				"year": 2025,
+				"value": 97.8765563964844
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -25427,25 +25445,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 10804871
+				"value": 11405627
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 5659014
+				"value": 5973658
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 5145857
+				"value": 5431969
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 116.747022016121
+				"value": 123.308891596147
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -25493,7 +25511,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 32081.8106150292
+				"value": 30567.6313646244
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -25505,7 +25523,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 29930
+				"value": 28330
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -25522,8 +25540,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 88.48704454
+				"year": 2025,
+				"value": 89.45162427
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -25541,7 +25559,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 3.32476489948602
+				"value": 3.14783788820343
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -25552,8 +25570,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2011,
-				"value": 94.4800033569336
+				"year": 2021,
+				"value": 96.7699966430664
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -25656,7 +25674,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 19532.3557719527
+				"value": 19910.3811640152
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -25668,7 +25686,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 19890
+				"value": 20010
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -25709,8 +25727,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2020,
-				"value": 99.8448081264108
+				"year": 2015,
+				"value": 96.5899963378906
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -25842,8 +25860,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 81.57806793
+				"year": 2025,
+				"value": 85.35536962
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -25872,8 +25890,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 94.8600006103516
+				"year": 2025,
+				"value": 95.4700012207031
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -25910,25 +25928,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 2972215
+				"value": 2873401
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 859219
+				"value": 830654
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 2112996
+				"value": 2042747
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 248.722541340296
+				"value": 273.584943429069
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -25976,7 +25994,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 72524.9066385222
+				"value": 75018.9726110839
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -25988,7 +26006,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 74330
+				"value": 77260
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -26024,7 +26042,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 47.3321641445828
+				"value": 43.030789653923
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -26035,8 +26053,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2014,
-				"value": 97.75
+				"year": 2024,
+				"value": 99.3199996948242
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -26082,25 +26100,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 19020271
+				"value": 19042237
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 9808459
+				"value": 9819787
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 9211812
+				"value": 9222450
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 82.805128650904
+				"value": 82.8206015299026
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -26148,7 +26166,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 22537.9532108047
+				"value": 22670.6646916172
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -26160,7 +26178,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 20190
+				"value": 20250
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -26177,8 +26195,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 91.29048551
+				"year": 2025,
+				"value": 93.15054174
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -26196,7 +26214,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 3.72055055783694
+				"value": 3.71985546956752
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -26245,19 +26263,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 6549143
+				"value": 6549901
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 3444925
+				"value": 3445323
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 3104218
+				"value": 3104578
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -26311,7 +26329,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 15262.0464193413
+				"value": 15503.6642592362
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -26323,7 +26341,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 13480
+				"value": 13600
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -26340,8 +26358,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 87.69071294
+				"year": 2025,
+				"value": 90.04391844
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -26497,8 +26515,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 94.36495368
+				"year": 2025,
+				"value": 95.56605136
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -26631,7 +26649,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1123.73874633225
+				"value": 1123.73874600445
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -26690,8 +26708,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2022,
-				"value": 78.7600021362305
+				"year": 2025,
+				"value": 82.5199966430664
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -26794,7 +26812,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 34536.6555456551
+				"value": 34445.0152728529
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -26806,7 +26824,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 36070
+				"value": 36060
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -27440,7 +27458,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 63133.2126736715
+				"value": 63844.9321215908
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -27452,7 +27470,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 63010
+				"value": 63620
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -27626,8 +27644,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 94.37757178
+				"year": 2025,
+				"value": 97.36776388
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -27703,19 +27721,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 2130986
+				"value": 2132979
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 1059206
+				"value": 1060197
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 1071780
+				"value": 1072782
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -27769,7 +27787,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 37376.2216079138
+				"value": 37703.9183259649
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -27798,8 +27816,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 90.76355487
+				"year": 2025,
+				"value": 91.56706052
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -27875,19 +27893,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 5413813
+				"value": 5414429
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 2771186
+				"value": 2771501
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 2642627
+				"value": 2642928
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
@@ -27941,7 +27959,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 28543.6653439813
+				"value": 28540.4179289996
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -27953,7 +27971,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 26410
+				"value": 26670
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -28157,8 +28175,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2019,
-				"value": 43.5800018310547
+				"year": 2025,
+				"value": 42.8899993896484
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -28412,7 +28430,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1954.71174194867
+				"value": 2244.15617466911
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -28424,7 +28442,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 1780
+				"value": 2040
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -28442,7 +28460,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2024,
-				"value": 60.11780167
+				"value": 62.25700961
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -28575,7 +28593,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 661.173877723116
+				"value": 673.323619306265
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -28587,7 +28605,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 640
+				"value": 670
 			},
 			"unemploymentPercent": {
 				"code": "SL.UEM.TOTL.ZS",
@@ -28732,7 +28750,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 7069.87230892274
+				"value": 7416.07868596196
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -28744,7 +28762,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 6140
+				"value": 6260
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -29052,7 +29070,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 4084.40062145233
+				"value": 4043.90228905756
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -29064,7 +29082,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 3800
+				"value": 3790
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -29244,8 +29262,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 66.47769928
+				"year": 2025,
+				"value": 82.24387
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -29274,8 +29292,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2024,
-				"value": 89.7699966430664
+				"year": 2025,
+				"value": 90.3499984741211
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -29378,7 +29396,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 42978.1317407037
+				"value": 43141.8579568587
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -29389,8 +29407,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 38950
+				"year": 2025,
+				"value": 41430
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -29445,25 +29463,25 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 25620427
+				"value": 25731836
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 12794815
+				"value": 12850453
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 12825612
+				"value": 12881383
 			},
 			"populationDensity": {
 				"code": "EN.POP.DNST",
 				"name": "Population density",
 				"year": 2024,
-				"value": 134.361269944998
+				"value": 134.166873604531
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -29523,7 +29541,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2022,
-				"value": 720
+				"value": 750
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -29559,7 +29577,7 @@
 				"code": "EN.GHG.CO2.PC.CE.AR5",
 				"name": "CO2 emissions excluding LULUCF per capita t CO2e",
 				"year": 2024,
-				"value": 1.27467701221914
+				"value": 1.27652391033785
 			},
 			"fertilityRate": {
 				"code": "SP.DYN.TFRT.IN",
@@ -29674,7 +29692,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 4108.25221093363
+				"value": 4299.56082216607
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -29686,7 +29704,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 3730
+				"value": 3890
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -29836,8 +29854,8 @@
 			"gdpPerCapitaCurrentUsd": {
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
-				"year": 2024,
-				"value": 37506.7798431288
+				"year": 2025,
+				"value": 39257.2831074592
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -29848,8 +29866,8 @@
 			"gniPerCapitaAtlasUsd": {
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
-				"year": 2024,
-				"value": 36760
+				"year": 2025,
+				"value": 39020
 			},
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
@@ -29976,7 +29994,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1022.33559390754
+				"value": 1021.98711097461
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -29988,7 +30006,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 970
+				"value": 980
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -30208,7 +30226,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2022,
-				"value": 72.5999984741211
+				"value": 70.9899978637695
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -30311,7 +30329,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 8056.56359761558
+				"value": 8055.72582783751
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -30323,7 +30341,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 7690
+				"value": 7680
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -30340,8 +30358,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 90.86718789
+				"year": 2025,
+				"value": 92.2589385
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -30370,8 +30388,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2022,
-				"value": 91.0999984741211
+				"year": 2025,
+				"value": 98.1900024414062
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -30533,8 +30551,8 @@
 			"adultLiteracyRatePercent": {
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
-				"year": 2009,
-				"value": 99.7298704511844
+				"year": 2020,
+				"value": 99.8300018310547
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -30646,7 +30664,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1340.9640193437
+				"value": 1410.34587530498
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -30658,7 +30676,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 1510
+				"value": 1620
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -30706,7 +30724,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2022,
-				"value": 69.4000015258789
+				"value": 70.1699981689453
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -30966,7 +30984,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 4656.63818386852
+				"value": 4638.5075810843
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -30978,7 +30996,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 4300
+				"value": 4280
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -30995,8 +31013,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 76.5
+				"year": 2025,
+				"value": 77.7
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -31129,7 +31147,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 6547.18646814228
+				"value": 6593.0000561352
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -31141,7 +31159,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 6840
+				"value": 7130
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -31292,7 +31310,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 18599.4420922378
+				"value": 18664.2583349925
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -31304,7 +31322,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 16300
+				"value": 16350
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -31455,7 +31473,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 18967.2704636681
+				"value": 18954.7660323626
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -31467,7 +31485,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 18550
+				"value": 18680
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -31618,7 +31636,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 6041.44908591428
+				"value": 7399.07809398491
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -31630,7 +31648,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 9780
+				"value": 9700
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -31672,7 +31690,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2022,
-				"value": 100
+				"value": 99.4000015258789
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -31844,7 +31862,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2022,
-				"value": 78.2099990844727
+				"value": 83.0100021362305
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -31959,7 +31977,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 5510
+				"value": 5530
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -32110,7 +32128,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1206.30450825002
+				"value": 1206.30450828714
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -32170,7 +32188,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2024,
-				"value": 77.0400009155273
+				"value": 74.2900009155273
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -32294,7 +32312,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 88810
+				"value": 89200
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -32439,7 +32457,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 25215.8238152781
+				"value": 25215.5507880839
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -32451,7 +32469,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 24020
+				"value": 23860
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -32602,7 +32620,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 3968.2720079072
+				"value": 4562.91443554448
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -32614,7 +32632,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 3670
+				"value": 4200
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -32774,7 +32792,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 12561.769166789
+				"value": 11964.2409712863
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -32786,7 +32804,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 12000
+				"value": 11450
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -32997,7 +33015,7 @@
 				"code": "SE.ADT.LITR.ZS",
 				"name": "Literacy rate, adult total percent of people ages 15 and above",
 				"year": 2017,
-				"value": 97.1837183128414
+				"value": 97.1837158203125
 			},
 			"healthExpenditurePercentGdp": {
 				"code": "SH.XPD.CHEX.GD.ZS",
@@ -33094,7 +33112,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2017,
-				"value": 77.7042682926829
+				"value": 77.7042682927
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -33233,7 +33251,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2017,
-				"value": 64.3774942980087
+				"value": 64.377494298
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -33354,7 +33372,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 5065.99091899299
+				"value": 5065.99091906064
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -33383,8 +33401,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 84.15
+				"year": 2025,
+				"value": 87.12
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -33517,7 +33535,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 4038.73520713411
+				"value": 4008.7321398226
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -33529,7 +33547,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 4410
+				"value": 4400
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -33786,19 +33804,19 @@
 				"code": "SP.POP.TOTL",
 				"name": "Population, total",
 				"year": 2025,
-				"value": 1576876
+				"value": 1583956
 			},
 			"populationFemale": {
 				"code": "SP.POP.TOTL.FE.IN",
 				"name": "Population, female",
 				"year": 2025,
-				"value": 801249
+				"value": 804847
 			},
 			"populationMale": {
 				"code": "SP.POP.TOTL.MA.IN",
 				"name": "Population, male",
 				"year": 2025,
-				"value": 775627
+				"value": 779109
 			},
 			"urbanPopulationPercent": {
 				"code": "SP.URB.TOTL.IN.ZS",
@@ -33846,7 +33864,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 7899.41841135202
+				"value": 7879.8327628801
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -33870,7 +33888,7 @@
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
 				"year": 2018,
-				"value": 89.4430319734879
+				"value": 89.4430319735
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -34151,7 +34169,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 6597.71450918774
+				"value": 6944.81717032243
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -34163,7 +34181,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 6270
+				"value": 6580
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -34314,7 +34332,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 1317.87771619597
+				"value": 1427.31880644888
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -34326,7 +34344,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 1200
+				"value": 1230
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
@@ -34343,8 +34361,8 @@
 			"internetUsersPercent": {
 				"code": "IT.NET.USER.ZS",
 				"name": "Individuals using the Internet percent of population",
-				"year": 2024,
-				"value": 17.10099983
+				"year": 2025,
+				"value": 29.7
 			},
 			"mobileSubscriptionsPer100": {
 				"code": "IT.CEL.SETS.P2",
@@ -34477,7 +34495,7 @@
 				"code": "NY.GDP.PCAP.CD",
 				"name": "GDP per capita current US dollars",
 				"year": 2025,
-				"value": 3021.43019873632
+				"value": 2876.78091192966
 			},
 			"gdpGrowthPercent": {
 				"code": "NY.GDP.MKTP.KD.ZG",
@@ -34489,7 +34507,7 @@
 				"code": "NY.GNP.PCAP.CD",
 				"name": "GNI per capita, Atlas method current US dollars",
 				"year": 2025,
-				"value": 2660
+				"value": 2630
 			},
 			"inflationConsumerPricesPercent": {
 				"code": "FP.CPI.TOTL.ZG",
