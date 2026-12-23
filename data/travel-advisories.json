@@ -260,7 +260,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-10-23T12:44:51Z",
+			"updatedAt": "2026-12-22T15:12:00Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/azerbaijan"
 		}
 	},
@@ -2129,7 +2129,7 @@
 		"uk": {
 			"destination": "Sri Lanka",
 			"alertStatus": [],
-			"updatedAt": "2026-09-21T14:39:53Z",
+			"updatedAt": "2026-12-23T10:26:40Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/sri-lanka"
 		}
 	},
@@ -3111,7 +3111,7 @@
 		"uk": {
 			"destination": "Serbia",
 			"alertStatus": [],
-			"updatedAt": "2026-12-12T09:46:47Z",
+			"updatedAt": "2026-12-22T13:00:58Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/serbia"
 		}
 	},

@@ -163371,29 +163371,6 @@
 		"modificationDate": "2017-04-09"
 	},
 	{
-		"geonameId": 8298706,
-		"name": "Niihama",
-		"asciiName": "Niihama",
-		"alternateNames": [
-			"IHA"
-		],
-		"unLocode": "JPIHA",
-		"airportLocationCode": "IHA",
-		"iataCode": "IHA",
-		"iataCodeSource": "unlocode-location-code",
-		"latitude": "33.95",
-		"longitude": "133.3",
-		"countryCode": "JP",
-		"countryName": "Japan",
-		"admin1Code": "05",
-		"admin2Code": "1855422",
-		"stateCode": "38",
-		"stateName": "Ehime",
-		"elevation": 0,
-		"timezone": "Asia/Tokyo",
-		"modificationDate": "2017-04-09"
-	},
-	{
 		"geonameId": 8533839,
 		"name": "Niijima Airport",
 		"asciiName": "Niijima Airport",
