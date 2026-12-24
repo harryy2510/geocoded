@@ -1160,7 +1160,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-11-30T14:39:48Z",
+			"updatedAt": "2026-12-23T16:58:30Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
 		}
 	},
@@ -2549,7 +2549,7 @@
 		"uk": {
 			"destination": "Maldives",
 			"alertStatus": [],
-			"updatedAt": "2026-12-14T15:49:14Z",
+			"updatedAt": "2026-12-23T16:06:30Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/maldives"
 		}
 	},
@@ -2933,7 +2933,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-12-10T10:41:07Z",
+			"updatedAt": "2026-12-23T16:11:06Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/pakistan"
 		}
 	},
@@ -3307,7 +3307,7 @@
 		"uk": {
 			"destination": "Slovakia",
 			"alertStatus": [],
-			"updatedAt": "2026-12-18T16:30:28Z",
+			"updatedAt": "2026-12-23T15:13:32Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/slovakia"
 		}
 	},
@@ -3800,7 +3800,7 @@
 		"uk": {
 			"destination": "Uganda",
 			"alertStatus": [],
-			"updatedAt": "2026-11-06T10:16:14Z",
+			"updatedAt": "2026-12-23T13:56:57Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/uganda"
 		}
 	},
