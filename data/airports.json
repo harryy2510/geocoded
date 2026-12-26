@@ -181980,13 +181980,13 @@
 		"longitude": "14.47722",
 		"countryCode": "MT",
 		"countryName": "Malta",
-		"admin1Code": "30",
-		"admin2Code": "",
+		"admin1Code": "STH",
+		"admin2Code": "25",
 		"stateCode": "",
 		"stateName": "",
 		"elevation": 0,
 		"timezone": "Europe/Malta",
-		"modificationDate": "2019-10-29"
+		"modificationDate": "2026-12-25"
 	},
 	{
 		"geonameId": 12022107,
