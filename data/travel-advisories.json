@@ -313,7 +313,7 @@
 			"alertStatus": [
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-12-28T18:13:36Z",
+			"updatedAt": "2026-12-30T14:29:04Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/bangladesh"
 		}
 	},
@@ -854,7 +854,7 @@
 			"alertStatus": [
 				"avoid_all_travel_to_whole_country"
 			],
-			"updatedAt": "2026-12-28T22:15:09Z",
+			"updatedAt": "2026-12-30T15:25:59Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/cuba"
 		}
 	},
@@ -2422,7 +2422,7 @@
 		"uk": {
 			"destination": "Mongolia",
 			"alertStatus": [],
-			"updatedAt": "2026-08-07T12:03:24Z",
+			"updatedAt": "2026-12-30T14:09:09Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/mongolia"
 		}
 	},
