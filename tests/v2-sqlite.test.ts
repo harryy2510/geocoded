@@ -302,6 +302,40 @@ describe('v2 against SQLite', () => {
 		])
 	})
 
+	test('offset pages match plain offsets when resumed from checkpoints', async () => {
+		const names = async (path: string) =>
+			(await json<Page<{ name: string }>>(await request(path))).data.map(
+				(city) => city.name
+			)
+		const base = '/v2/cities?sort=-population&fields=name'
+		const seen: string[] = []
+		for (const offset of [0, 2, 4]) {
+			seen.push(...(await names(`${base}&limit=2&offset=${offset}`)))
+		}
+		expect(seen).toEqual([
+			'Tokyo',
+			'Osaka',
+			'Kawasaki',
+			'Nerima',
+			'Setagaya',
+			'Chiba'
+		])
+		// Between checkpoints, with another page size, and repeated.
+		expect(await names(`${base}&limit=2&offset=3`)).toEqual([
+			'Nerima',
+			'Setagaya'
+		])
+		expect(await names(`${base}&limit=3&offset=1`)).toEqual([
+			'Osaka',
+			'Kawasaki',
+			'Nerima'
+		])
+		expect(await names(`${base}&limit=2&offset=2`)).toEqual([
+			'Kawasaki',
+			'Nerima'
+		])
+	})
+
 	test('still accepts cursors issued as bare offsets', async () => {
 		const legacy = btoa('2').replace(/=/g, '')
 		const body = await json<Page<{ name: string }>>(
