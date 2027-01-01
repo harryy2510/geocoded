@@ -11,7 +11,8 @@
 	},
 	"dependencies": {
 		"hono": "^4.12.15",
-		"neverthrow": "8.2.0"
+		"neverthrow": "8.2.0",
+		"quick-lru": "8.0.0"
 	},
 	"devDependencies": {
 		"wrangler": "^4.86.0"

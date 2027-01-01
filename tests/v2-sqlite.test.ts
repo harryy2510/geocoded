@@ -476,4 +476,37 @@ describe('v2 against SQLite', () => {
 		expect(response.headers.get('Sunset')).toBe('Wed, 31 Mar 2027 23:59:59 GMT')
 		expect(response.headers.get('Link')).toContain('rel="successor-version"')
 	})
+
+	test('walks the sort indexes instead of scanning and sorting the table', () => {
+		for (const [table, column] of [
+			['cities', 'name'],
+			['states', 'name'],
+			['countries', 'name'],
+			['airports', 'name'],
+			['languages', 'reference_name']
+		]) {
+			const plan = sqlite
+				.query<{ detail: string }, []>(
+					`EXPLAIN QUERY PLAN SELECT *, rowid FROM ${table} ORDER BY ${column} ASC, rowid ASC LIMIT 25 OFFSET 100`
+				)
+				.all()
+				.map((row) => row.detail)
+				.join(' | ')
+			expect(plan).not.toContain('TEMP B-TREE')
+			expect(plan).toContain('_sort_')
+		}
+	})
+
+	test('counts each list total once, not on every page', async () => {
+		const first = await json<{ meta: { total: number } }>(
+			await request('/v2/cities?limit=1&offset=1')
+		)
+		insert('cities', { country_code: 'JP', name: 'Count Cache Town' })
+		const second = await json<{ meta: { total: number } }>(
+			await request('/v2/cities?limit=1&offset=2')
+		)
+		expect(first.meta.total).toBeGreaterThan(0)
+		expect(second.meta.total).toBe(first.meta.total)
+		sqlite.query("DELETE FROM cities WHERE name = 'Count Cache Town'").run()
+	})
 })
