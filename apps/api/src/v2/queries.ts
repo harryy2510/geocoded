@@ -1,3 +1,4 @@
+import QuickLRU from 'quick-lru'
 import { search, type SearchResultType } from '../v1/db/queries'
 import {
 	distanceBindings,
@@ -65,6 +66,13 @@ export type V2LookupResult<T> =
 	| { status: 'ambiguous'; matches: T[] }
 
 const LOOKUP_MATCH_LIMIT = 25
+// COUNT(*) reads every matching row, and the data changes once a day.
+const COUNT_CACHE_MAX_AGE_MS = 60 * 60 * 1000
+// Module scope: the D1 binding object is not guaranteed to be reused across requests.
+const countCache = new QuickLRU<string, number>({
+	maxSize: 1000,
+	maxAge: COUNT_CACHE_MAX_AGE_MS
+})
 
 const CONTINENTS_TABLE =
 	"(SELECT continent AS id, continent AS name, COUNT(*) AS country_count FROM countries WHERE continent <> '' GROUP BY continent)"
@@ -660,15 +668,15 @@ const DATASETS: Array<Omit<V2DatasetMeta, 'records'> & { table: string }> = [
 ]
 
 export async function getV2Meta(db: D1Database): Promise<V2Meta> {
-	const batch = await db.batch([
-		db.prepare(
-			'SELECT source_hash, applied_at FROM seed_files ORDER BY filename'
-		),
-		...DATASETS.map((dataset) =>
-			db.prepare(`SELECT COUNT(*) AS total FROM ${dataset.table}`)
-		)
+	const [seedResult, records] = await Promise.all([
+		db
+			.prepare(
+				'SELECT source_hash, applied_at FROM seed_files ORDER BY filename'
+			)
+			.all(),
+		Promise.all(DATASETS.map((dataset) => countRows(db, dataset.table, '', [])))
 	])
-	const seeds = resultRows(batch[0])
+	const seeds = resultRows(seedResult)
 	const hashes = seeds.map((row) => stringValue(row.source_hash)).join(',')
 	const appliedAt = seeds
 		.map((row) => stringValue(row.applied_at))
@@ -680,7 +688,7 @@ export async function getV2Meta(db: D1Database): Promise<V2Meta> {
 		updatedAt: appliedAt ? `${appliedAt.replace(' ', 'T')}Z` : null,
 		datasets: DATASETS.map(({ table: _table, ...dataset }, index) => ({
 			...dataset,
-			records: resultTotal(batch[index + 1], 0)
+			records: records[index] ?? 0
 		}))
 	}
 }
@@ -712,25 +720,17 @@ async function listRows<T extends object>(
 		clauses.push(nearQuery.whereSql)
 		bindings.push(...nearQuery.bindings)
 		const whereSql = ` WHERE ${clauses.join(' AND ')}`
-		const batch = await db.batch([
+		const [page, total] = await Promise.all([
 			db
 				.prepare(
 					`SELECT * FROM ${table}${whereSql} ORDER BY ${nearQuery.distanceSql} LIMIT ? OFFSET ?`
 				)
-				.bind(
-					...bindings,
-					...distanceBindings(near),
-					query.limit,
-					query.offset
-				),
-			db
-				.prepare(`SELECT COUNT(*) AS total FROM ${table}${whereSql}`)
-				.bind(...bindings)
+				.bind(...bindings, ...distanceBindings(near), query.limit, query.offset)
+				.all(),
+			countRows(db, table, whereSql, bindings)
 		])
-		const rows = resultRows(batch[0]).map((row) =>
-			withDistance(row, near, mapRow)
-		)
-		return { rows, total: resultTotal(batch[1], rows.length), last: null }
+		const rows = resultRows(page).map((row) => withDistance(row, near, mapRow))
+		return { rows, total: total ?? rows.length, last: null }
 	}
 
 	// Keyset paging needs a real table (for rowid) and a sort column.
@@ -758,26 +758,44 @@ async function listRows<T extends object>(
 		? `SELECT *, rowid AS __rowid FROM ${table}`
 		: `SELECT * FROM ${table}`
 
-	const batch = await db.batch([
+	const [page, total] = await Promise.all([
 		db
 			.prepare(`${selectSql}${pageWhereSql}${orderBySql} LIMIT ? OFFSET ?`)
 			.bind(
 				...pageBindings,
 				query.limit,
 				keyset && query.after ? 0 : query.offset
-			),
-		db
-			.prepare(`SELECT COUNT(*) AS total FROM ${table}${whereSql}`)
-			.bind(...bindings)
+			)
+			.all(),
+		countRows(db, table, whereSql, bindings)
 	])
 
-	const rawRows = resultRows(batch[0])
+	const rawRows = resultRows(page)
 	const lastRow = rawRows.at(-1)
 	return {
 		rows: rawRows.map(mapRow),
-		total: resultTotal(batch[1], rawRows.length),
+		total: total ?? rawRows.length,
 		last: keyset && lastRow ? keysetOf(lastRow, keyset.column) : null
 	}
+}
+
+async function countRows(
+	db: D1Database,
+	table: string,
+	whereSql: string,
+	bindings: ReadonlyArray<string | number>
+): Promise<number | null> {
+	const key = JSON.stringify([table, whereSql, bindings])
+	const cached = countCache.get(key)
+	if (cached !== undefined) return cached
+	const result = await db
+		.prepare(`SELECT COUNT(*) AS total FROM ${table}${whereSql}`)
+		.bind(...bindings)
+		.all()
+	const total = resultTotal(result, -1)
+	if (total < 0) return null
+	countCache.set(key, total)
+	return total
 }
 
 function keysetOf(row: D1Row, column: string): V2Keyset | null {

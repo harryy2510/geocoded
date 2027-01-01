@@ -1,4 +1,5 @@
 import { Hono, type Context } from 'hono'
+import { cache } from 'hono/cache'
 import { err, errAsync, ok, okAsync, Result, ResultAsync } from 'neverthrow'
 import { createPostmanCollection } from '../postman'
 import { getSiteConfig } from '../site-config'
@@ -80,6 +81,18 @@ type ListFn<T> = (
 ) => Promise<V2ListResult<T>>
 
 const v2App = new Hono<AppEnv>()
+
+// Worker responses skip Cloudflare's CDN cache, so Cache-Control alone never cached
+// anything: every request hit D1. The Cache API is free and is purged with the zone
+// after each seed. Only 200s with a public Cache-Control are stored.
+v2App.get(
+	'*',
+	cache({
+		cacheName: 'geocoded-v2',
+		wait: false,
+		onCacheNotAvailable: false
+	})
+)
 
 const INTERNAL_ERROR = v2Error(
 	'internal_error',
