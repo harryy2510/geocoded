@@ -74,6 +74,17 @@ const countCache = new QuickLRU<string, number>({
 	maxAge: COUNT_CACHE_MAX_AGE_MS
 })
 
+// Where each served keyset page ended, by its offset. A client that pages with
+// `offset` then resumes from the nearest earlier checkpoint with a keyset seek,
+// so deep offsets stop scanning every row before them. Pages are identical to
+// plain OFFSET paging; entries expire quickly so a reseed can't skew them long.
+const CHECKPOINT_MAX_AGE_MS = 10 * 60 * 1000
+const CHECKPOINTS_PER_LIST = 256
+const offsetCheckpoints = new QuickLRU<string, Map<number, V2Keyset>>({
+	maxSize: 500,
+	maxAge: CHECKPOINT_MAX_AGE_MS
+})
+
 const CONTINENTS_TABLE =
 	"(SELECT continent AS id, continent AS name, COUNT(*) AS country_count FROM countries WHERE continent <> '' GROUP BY continent)"
 
@@ -739,13 +750,27 @@ async function listRows<T extends object>(
 	const whereSql = clauses.length > 0 ? ` WHERE ${clauses.join(' AND ')}` : ''
 	const pageClauses = [...clauses]
 	const pageBindings = [...bindings]
-	if (keyset && query.after) {
+	const checkpointKey = keyset
+		? JSON.stringify([table, whereSql, bindings, keyset.column, direction])
+		: null
+	// An offset request resumes from the closest checkpoint at or before it.
+	const resume =
+		checkpointKey && !query.after && query.offset > 0
+			? nearestCheckpoint(checkpointKey, query.offset)
+			: null
+	const after = query.after ?? resume?.keyset ?? null
+	const pageOffset = query.after
+		? 0
+		: resume
+			? query.offset - resume.offset
+			: query.offset
+	if (keyset && after) {
 		// DESC puts NULL sort values last; keep them reachable after the last non-null key.
 		const nullTail = direction === 'DESC' ? ` OR ${keyset.column} IS NULL` : ''
 		pageClauses.push(
 			`((${keyset.column}, rowid) ${direction === 'ASC' ? '>' : '<'} (?, ?)${nullTail})`
 		)
-		pageBindings.push(query.after.value, query.after.rowid)
+		pageBindings.push(after.value, after.rowid)
 	}
 	const pageWhereSql =
 		pageClauses.length > 0 ? ` WHERE ${pageClauses.join(' AND ')}` : ''
@@ -761,22 +786,48 @@ async function listRows<T extends object>(
 	const [page, total] = await Promise.all([
 		db
 			.prepare(`${selectSql}${pageWhereSql}${orderBySql} LIMIT ? OFFSET ?`)
-			.bind(
-				...pageBindings,
-				query.limit,
-				keyset && query.after ? 0 : query.offset
-			)
+			.bind(...pageBindings, query.limit, keyset ? pageOffset : query.offset)
 			.all(),
 		countRows(db, table, whereSql, bindings)
 	])
 
 	const rawRows = resultRows(page)
 	const lastRow = rawRows.at(-1)
+	const last = keyset && lastRow ? keysetOf(lastRow, keyset.column) : null
+	if (checkpointKey && last) {
+		saveCheckpoint(checkpointKey, query.offset + rawRows.length, last)
+	}
 	return {
 		rows: rawRows.map(mapRow),
 		total: total ?? rawRows.length,
-		last: keyset && lastRow ? keysetOf(lastRow, keyset.column) : null
+		last
 	}
+}
+
+function nearestCheckpoint(
+	key: string,
+	offset: number
+): { offset: number; keyset: V2Keyset } | null {
+	const checkpoints = offsetCheckpoints.get(key)
+	if (!checkpoints) return null
+	let best: { offset: number; keyset: V2Keyset } | null = null
+	for (const [at, keyset] of checkpoints) {
+		if (at <= offset && (!best || at > best.offset))
+			best = { offset: at, keyset }
+	}
+	return best
+}
+
+function saveCheckpoint(key: string, offset: number, keyset: V2Keyset): void {
+	const checkpoints = offsetCheckpoints.get(key) ?? new Map<number, V2Keyset>()
+	checkpoints.delete(offset)
+	checkpoints.set(offset, keyset)
+	// Maps keep insertion order: drop the oldest once full.
+	if (checkpoints.size > CHECKPOINTS_PER_LIST) {
+		const oldest = checkpoints.keys().next().value
+		if (oldest !== undefined) checkpoints.delete(oldest)
+	}
+	offsetCheckpoints.set(key, checkpoints)
 }
 
 async function countRows(
