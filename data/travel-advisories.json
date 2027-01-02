@@ -21,15 +21,17 @@
 		"countryName": "United Arab Emirates",
 		"us": {
 			"destination": "United Arab Emirates",
-			"level": 3,
-			"levelLabel": "Reconsider Travel",
-			"updated": "2026-12-21",
+			"level": 4,
+			"levelLabel": "Do Not Travel",
+			"updated": "2027-01-01",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html"
 		},
 		"uk": {
 			"destination": "United Arab Emirates",
-			"alertStatus": [],
-			"updatedAt": "2026-11-18T16:33:03Z",
+			"alertStatus": [
+				"avoid_all_but_essential_travel_to_whole_country"
+			],
+			"updatedAt": "2027-01-02T01:19:05Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
 		}
 	},
@@ -375,15 +377,17 @@
 		"countryName": "Bahrain",
 		"us": {
 			"destination": "Bahrain",
-			"level": 3,
-			"levelLabel": "Reconsider Travel",
-			"updated": "2026-10-23",
+			"level": 4,
+			"levelLabel": "Do Not Travel",
+			"updated": "2027-01-01",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html"
 		},
 		"uk": {
 			"destination": "Bahrain",
-			"alertStatus": [],
-			"updatedAt": "2026-11-18T16:31:19Z",
+			"alertStatus": [
+				"avoid_all_but_essential_travel_to_whole_country"
+			],
+			"updatedAt": "2027-01-02T01:21:45Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/bahrain"
 		}
 	},
@@ -911,7 +915,7 @@
 		"uk": {
 			"destination": "Cyprus",
 			"alertStatus": [],
-			"updatedAt": "2026-12-01T11:34:27Z",
+			"updatedAt": "2027-01-01T23:12:01Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/cyprus"
 		}
 	},
@@ -1090,7 +1094,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-12-04T14:25:02Z",
+			"updatedAt": "2027-01-01T23:10:59Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/egypt"
 		}
 	},
@@ -1675,9 +1679,9 @@
 			"destination": "Israel",
 			"alertStatus": [
 				"avoid_all_travel_to_parts",
-				"avoid_all_but_essential_travel_to_parts"
+				"avoid_all_but_essential_travel_to_whole_country"
 			],
-			"updatedAt": "2026-12-31T16:27:46Z",
+			"updatedAt": "2027-01-02T01:22:49Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/israel"
 		}
 	},
@@ -1733,7 +1737,7 @@
 				"avoid_all_travel_to_parts",
 				"avoid_all_but_essential_travel_to_parts"
 			],
-			"updatedAt": "2026-12-22T09:44:04Z",
+			"updatedAt": "2027-01-01T23:43:05Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/iraq"
 		}
 	},
@@ -1752,7 +1756,7 @@
 			"alertStatus": [
 				"avoid_all_travel_to_whole_country"
 			],
-			"updatedAt": "2026-11-18T16:30:59Z",
+			"updatedAt": "2027-01-01T17:05:51Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/iran"
 		}
 	},
@@ -1818,17 +1822,18 @@
 		"countryName": "Jordan",
 		"us": {
 			"destination": "Jordan",
-			"level": 3,
-			"levelLabel": "Reconsider Travel",
-			"updated": "2026-10-23",
+			"level": 4,
+			"levelLabel": "Do Not Travel",
+			"updated": "2027-01-01",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html"
 		},
 		"uk": {
 			"destination": "Jordan",
 			"alertStatus": [
-				"avoid_all_travel_to_parts"
+				"avoid_all_travel_to_parts",
+				"avoid_all_but_essential_travel_to_whole_country"
 			],
-			"updatedAt": "2026-11-18T16:31:10Z",
+			"updatedAt": "2027-01-02T01:24:54Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/jordan"
 		}
 	},
@@ -1997,15 +2002,17 @@
 		"countryName": "Kuwait",
 		"us": {
 			"destination": "Kuwait",
-			"level": 3,
-			"levelLabel": "Reconsider Travel",
-			"updated": "2026-10-23",
+			"level": 4,
+			"levelLabel": "Do Not Travel",
+			"updated": "2027-01-01",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kwt.html"
 		},
 		"uk": {
 			"destination": "Kuwait",
-			"alertStatus": [],
-			"updatedAt": "2026-11-18T16:31:45Z",
+			"alertStatus": [
+				"avoid_all_but_essential_travel_to_whole_country"
+			],
+			"updatedAt": "2027-01-02T01:20:13Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/kuwait"
 		}
 	},
@@ -2076,9 +2083,9 @@
 			"destination": "Lebanon",
 			"alertStatus": [
 				"avoid_all_travel_to_parts",
-				"avoid_all_but_essential_travel_to_parts"
+				"avoid_all_but_essential_travel_to_whole_country"
 			],
-			"updatedAt": "2026-12-27T11:23:44Z",
+			"updatedAt": "2027-01-02T01:26:51Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/lebanon"
 		}
 	},
@@ -2814,15 +2821,15 @@
 		"countryName": "Oman",
 		"us": {
 			"destination": "Oman",
-			"level": 3,
-			"levelLabel": "Reconsider Travel",
-			"updated": "2026-12-11",
+			"level": 4,
+			"levelLabel": "Do Not Travel",
+			"updated": "2027-01-01",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
 		},
 		"uk": {
 			"destination": "Oman",
 			"alertStatus": [],
-			"updatedAt": "2026-11-18T16:31:54Z",
+			"updatedAt": "2027-01-02T01:30:26Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/oman"
 		}
 	},
@@ -2996,9 +3003,9 @@
 			"destination": "Palestine",
 			"alertStatus": [
 				"avoid_all_travel_to_parts",
-				"avoid_all_but_essential_travel_to_parts"
+				"avoid_all_but_essential_travel_to_whole_country"
 			],
-			"updatedAt": "2026-12-31T16:28:53Z",
+			"updatedAt": "2027-01-02T01:24:49Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/palestine"
 		}
 	},
@@ -3058,15 +3065,17 @@
 		"countryName": "Qatar",
 		"us": {
 			"destination": "Qatar",
-			"level": 3,
-			"levelLabel": "Reconsider Travel",
-			"updated": "2026-10-23",
+			"level": 4,
+			"levelLabel": "Do Not Travel",
+			"updated": "2027-01-01",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.qat.html"
 		},
 		"uk": {
 			"destination": "Qatar",
-			"alertStatus": [],
-			"updatedAt": "2026-11-18T16:32:02Z",
+			"alertStatus": [
+				"avoid_all_but_essential_travel_to_whole_country"
+			],
+			"updatedAt": "2027-01-02T01:23:19Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/qatar"
 		}
 	},
@@ -3158,18 +3167,18 @@
 		"countryName": "Saudi Arabia",
 		"us": {
 			"destination": "Saudi Arabia",
-			"level": 3,
-			"levelLabel": "Reconsider Travel",
-			"updated": "2026-10-23",
+			"level": 4,
+			"levelLabel": "Do Not Travel",
+			"updated": "2027-01-01",
 			"url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html"
 		},
 		"uk": {
 			"destination": "Saudi Arabia",
 			"alertStatus": [
 				"avoid_all_travel_to_parts",
-				"avoid_all_but_essential_travel_to_parts"
+				"avoid_all_but_essential_travel_to_whole_country"
 			],
-			"updatedAt": "2026-12-15T12:36:19Z",
+			"updatedAt": "2027-01-02T01:29:00Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
 		}
 	},
@@ -3477,7 +3486,7 @@
 			"alertStatus": [
 				"avoid_all_travel_to_whole_country"
 			],
-			"updatedAt": "2026-11-18T16:36:20Z",
+			"updatedAt": "2027-01-01T23:44:34Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/syria"
 		}
 	},
@@ -3693,7 +3702,7 @@
 			"alertStatus": [
 				"avoid_all_travel_to_parts"
 			],
-			"updatedAt": "2026-11-18T16:36:28Z",
+			"updatedAt": "2027-01-01T23:11:33Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/turkey"
 		}
 	},
@@ -4015,7 +4024,7 @@
 			"alertStatus": [
 				"avoid_all_travel_to_whole_country"
 			],
-			"updatedAt": "2026-12-10T16:43:18Z",
+			"updatedAt": "2027-01-01T23:37:49Z",
 			"url": "https://www.gov.uk/foreign-travel-advice/yemen"
 		}
 	},
